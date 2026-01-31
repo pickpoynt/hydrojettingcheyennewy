@@ -4,20 +4,20 @@ const RandomLinks = () => {
   // Randomly selected 4 links from the provided list
   const links = [
     {
-      name: "Generator Interlock Kit Installation MA",
-      url: "https://generatorinterlockkitinstallationma.vercel.app/"
+      name: "Emergency Slab Leak Detection Naperville",
+      url: "https://emergencyslableakdetectionnapervill.vercel.app/"
     },
     {
-      name: "Aluminum Wiring Replacement Naperville IL",
-      url: "https://aluminumwiringreplacementnapervilleil.netlify.app/"
+      name: "Galvanized Pipe Replacement Akron",
+      url: "https://galvanized-pipe-replacement-akron.lovable.app/"
     },
     {
-      name: "Backflow Testing Service Boise",
-      url: "https://backflowtestingserviceboise.vercel.app/"
+      name: "Tankless Water Heater Descaling Bellevue",
+      url: "https://tanklesswaterheaterdescalingbellevu.vercel.app/"
     },
     {
-      name: "Electrical Panel Upgrade Los Altos Hills",
-      url: "https://electricalpanelupgradelosaltoshills.vercel.app/"
+      name: "Well Pump Replacement Overland Park KS",
+      url: "https://wellpumpreplacementoverlandparkks.netlify.app/"
     }
   ];
 

@@ -1,43 +1,43 @@
-import { Shield, Zap, Clock, Home, HardHat, DollarSign } from "lucide-react";
+import { Shield, Droplets, Clock, Home, HardHat, DollarSign } from "lucide-react";
 
 const reasons = [
   {
     icon: Shield,
-    title: "Licensed Electricians",
-    description: "Our hot tub electrical technicians are licensed Michigan electricians with specialized training in spa electrical systems. We follow strict safety protocols and National Electrical Code standards for your protection."
+    title: "Licensed Plumbers",
+    description: "Our leak detection technicians are licensed New Mexico plumbers with specialized training in advanced leak detection technology. We follow strict safety protocols and industry standards for accurate results."
   },
   {
-    icon: Zap,
-    title: "Electrical Safety Experts",
-    description: "We specialize in hot tub electrical installations with GFCI protection, proper grounding, and 220V wiring. Our team understands the critical importance of electrical safety for spa operation in Marshall homes."
+    icon: Droplets,
+    title: "Water System Experts",
+    description: "We specialize in leak detection for all types of water systems including residential, commercial, and irrigation. Our team understands the critical importance of early leak detection in Albuquerque's unique conditions."
   },
   {
     icon: Home,
-    title: "Marshall Community Focused",
-    description: "We understand Marshall's unique electrical challenges, from seasonal weather effects to local permitting requirements. Our local expertise ensures solutions tailored to Calhoun County properties."
+    title: "Albuquerque Community Focused",
+    description: "We understand Albuquerque's unique plumbing challenges, from desert climate effects to aging infrastructure. Our local expertise ensures solutions tailored to Bernalillo County properties."
   },
   {
     icon: HardHat,
     title: "Emergency Response",
-    description: "We provide 24/7 emergency hot tub electrical repair services because electrical issues can compromise spa safety. Fast response times to restore safe operation and minimize downtime."
+    description: "We provide 24/7 emergency leak detection services because water damage can't wait. Fast response times to locate leaks quickly and minimize property damage."
   },
   {
     icon: DollarSign,
     title: "Transparent Pricing",
-    description: "We provide detailed written estimates before work begins with no hidden fees. Our competitive pricing includes all labor, materials, and permit fees for complete electrical installations."
+    description: "We provide detailed written estimates before work begins with no hidden fees. Our competitive pricing includes all equipment use and professional consultation for complete leak detection services."
   },
   {
     icon: Clock,
     title: "Reliable Service",
-    description: "We respect your time with punctual appointments and efficient electrical installations. Most hot tub hookups can be completed in one visit, with immediate testing to ensure proper operation."
+    description: "We respect your time with punctual appointments and efficient leak detection. Most leak locations can be identified in one visit, with immediate reporting of findings and repair recommendations."
   }
 ];
 
 const stats = [
-  { number: "200+", label: "Hot Tubs Wired" },
-  { number: "100%", label: "Licensed Electricians" },
+  { number: "500+", label: "Leaks Detected" },
+  { number: "100%", label: "Licensed Plumbers" },
   { number: "24/7", label: "Emergency Service" },
-  { number: "Local", label: "Marshall" }
+  { number: "Local", label: "Albuquerque" }
 ];
 
 const WhyUs = () => {
@@ -46,10 +46,10 @@ const WhyUs = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-            Why Marshall Chooses Our Hot Tub Electrical Services
+            Why Albuquerque Chooses Our Leak Detection Services
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Combining electrical expertise with local knowledge to deliver reliable hot tub electrical installations that protect Marshall families and ensure safe spa operation.
+            Combining leak detection expertise with local knowledge to deliver reliable leak detection services that protect Albuquerque families and businesses from water damage.
           </p>
         </div>
 

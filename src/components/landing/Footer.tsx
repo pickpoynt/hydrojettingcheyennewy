@@ -6,24 +6,24 @@ const Footer = () => {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "Hot tub electrical hookup cost Marshall MI | Marshall Hot Tub Electricians",
-    "image": "/hottub_electrical_hero.jpg",
+    "name": "Leak detection Albuquerque NM | Albuquerque Leak Detection Pros",
+    "image": "/leak_detection_hero.jpg",
     "telephone": "8777921410",
-    "email": "service@marshallhottubelectricians.com",
+    "email": "service@albuquerqueleakdetectionpros.com",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Main Street",
-      "addressLocality": "Marshall",
-      "addressRegion": "MI",
-      "postalCode": "49068",
+      "addressLocality": "Albuquerque",
+      "addressRegion": "NM",
+      "postalCode": "87101",
       "addressCountry": "US"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": "42.2695",
-      "longitude": "-85.2172"
+      "latitude": "35.0844",
+      "longitude": "-106.6504"
     },
-    "url": "https://hottub-electrical-hookup-marshall-mi.com",
+    "url": "https://leak-detection-albuquerque-nm.com",
     "priceRange": "$$",
     "openingHoursSpecification": [
       {
@@ -36,22 +36,22 @@ const Footer = () => {
     "sameAs": [],
     "areaServed": {
       "@type": "City",
-      "name": "Marshall",
+      "name": "Albuquerque",
       "containedInPlace": {
         "@type": "State",
-        "name": "Michigan"
+        "name": "New Mexico"
       }
     },
-    "description": "Professional hot tub electrical installation and spa wiring services in Marshall, Michigan. We provide expert hot tub electrical hookup, GFCI protection, 220V wiring, and permit assistance for safe spa operation in Calhoun County.",
+    "description": "Professional leak detection and water leak services in Albuquerque, New Mexico. We provide expert leak detection, pipe inspection, and underground leak locating for residential and commercial properties in Bernalillo County.",
     "services": [
-      "Hot tub electrical hookup Marshall MI",
-      "GFCI spa wiring Marshall",
-      "220V hot tub installation",
-      "Hot tub electrical permit Marshall",
-      "Existing hot tub upgrades",
-      "Outdoor electrical solutions",
-      "New construction wiring",
-      "24/7 emergency electrical service"
+      "Leak detection Albuquerque NM",
+      "Water leak detection Albuquerque",
+      "Underground leak detection Albuquerque",
+      "Slab leak detection Albuquerque",
+      "Pipe inspection services",
+      "Emergency leak response",
+      "Commercial leak detection",
+      "24/7 emergency leak service"
     ]
   };
 
@@ -64,17 +64,17 @@ const Footer = () => {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-lg bg-orange-600 flex items-center justify-center">
-                <span className="text-white font-heading font-bold text-lg">MHE</span>
+              <div className="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center">
+                <span className="text-white font-heading font-bold text-lg">ALD</span>
               </div>
-              <span className="font-heading font-bold text-lg">Marshall Hot Tub Electricians</span>
+              <span className="font-heading font-bold text-lg">Albuquerque Leak Detection Pros</span>
             </div>
             <p className="text-slate-400 mb-4 text-sm leading-relaxed">
-              Professional hot tub electrical installation services for Marshall and Calhoun County. We provide expert spa wiring and electrical solutions to ensure safe hot tub operation.
+              Professional leak detection services for Albuquerque and Bernalillo County. We provide expert water leak detection and pipe inspection solutions to protect your property from water damage.
             </p>
-            <div className="flex items-center gap-2 text-orange-500">
+            <div className="flex items-center gap-2 text-blue-500">
               <Shield className="w-4 h-4" />
-              <span className="text-sm font-medium">Licensed MI Electricians</span>
+              <span className="text-sm font-medium">Licensed NM Plumbers</span>
             </div>
           </div>
 
@@ -82,12 +82,12 @@ const Footer = () => {
           <div>
             <h3 className="font-heading font-bold text-lg mb-4">Our Services</h3>
             <ul className="space-y-2 text-slate-400 text-sm">
-              <li>Hot Tub Electrical Hookup</li>
-              <li>GFCI Spa Wiring</li>
-              <li>220V Installation</li>
-              <li>Permit Assistance</li>
-              <li>Existing Hot Tub Upgrades</li>
-              <li>Outdoor Electrical Solutions</li>
+              <li>Water Leak Detection</li>
+              <li>Underground Leak Detection</li>
+              <li>Slab Leak Detection</li>
+              <li>Pipe Inspection Services</li>
+              <li>Emergency Leak Response</li>
+              <li>Commercial Leak Detection</li>
             </ul>
           </div>
 
@@ -100,12 +100,12 @@ const Footer = () => {
                 <a href="tel:8777921410" className="hover:text-white transition-colors">(877) 792-1410</a>
               </li>
               <li className="flex items-center gap-2">
-                <Mail className="w-4 h-4 text-orange-500" />
-                <a href="mailto:service@marshallhottubelectricians.com" className="hover:text-white transition-colors">service@marshallhottubelectricians.com</a>
+                <Mail className="w-4 h-4 text-blue-500" />
+                <a href="mailto:service@albuquerqueleakdetectionpros.com" className="hover:text-white transition-colors">service@albuquerqueleakdetectionpros.com</a>
               </li>
               <li className="flex items-start gap-2">
-                <MapPin className="w-4 h-4 text-orange-500 mt-0.5" />
-                <span>Marshall, Michigan<br />Calhoun County</span>
+                <MapPin className="w-4 h-4 text-blue-500 mt-0.5" />
+                <span>Albuquerque, New Mexico<br />Bernalillo County</span>
               </li>
               <li className="flex items-center gap-2">
                 <Clock className="w-4 h-4 text-orange-500" />
@@ -118,14 +118,14 @@ const Footer = () => {
           <div>
             <h3 className="font-heading font-bold text-lg mb-4">Service Areas</h3>
             <ul className="space-y-1 text-slate-400 text-sm">
-              <li>Marshall, MI</li>
-              <li>Battle Creek, MI</li>
-              <li>Athens, MI</li>
-              <li>Albion, MI</li>
-              <li>Tekonsha, MI</li>
-              <li>Homer, MI</li>
-              <li>Calhoun County</li>
-              <li>Jackson County</li>
+              <li>Albuquerque, NM</li>
+              <li>Rio Rancho, NM</li>
+              <li>Bernalillo, NM</li>
+              <li>Corrales, NM</li>
+              <li>Los Lunas, NM</li>
+              <li>Bosque Farms, NM</li>
+              <li>Bernalillo County</li>
+              <li>Sandoval County</li>
             </ul>
           </div>
         </div>
@@ -134,26 +134,26 @@ const Footer = () => {
         <div className="border-t border-slate-800 pt-8 mb-8">
           <h3 className="font-heading font-bold text-lg mb-4 text-center">Related Services</h3>
           <div className="flex flex-wrap justify-center gap-4 text-sm">
-            <a href="https://generatorinterlockkitinstallationma.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-orange-500 hover:bg-slate-800 transition-all duration-300">
-              Generator Interlock Kit <ExternalLink className="w-3 h-3" />
+            <a href="https://emergencyslableakdetectionnapervill.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-blue-500 hover:bg-slate-800 transition-all duration-300">
+              Emergency Slab Leak <ExternalLink className="w-3 h-3" />
             </a>
-            <a href="https://aluminumwiringreplacementnapervilleil.netlify.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-orange-500 hover:bg-slate-800 transition-all duration-300">
-              Aluminum Wiring <ExternalLink className="w-3 h-3" />
+            <a href="https://galvanized-pipe-replacement-akron.lovable.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-blue-500 hover:bg-slate-800 transition-all duration-300">
+              Galvanized Pipe Replacement <ExternalLink className="w-3 h-3" />
             </a>
-            <a href="https://backflowtestingserviceboise.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-orange-500 hover:bg-slate-800 transition-all duration-300">
-              Backflow Testing <ExternalLink className="w-3 h-3" />
+            <a href="https://tanklesswaterheaterdescalingbellevu.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-blue-500 hover:bg-slate-800 transition-all duration-300">
+              Tankless Descaling <ExternalLink className="w-3 h-3" />
             </a>
-            <a href="https://electricalpanelupgradelosaltoshills.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-orange-500 hover:bg-slate-800 transition-all duration-300">
-              Electrical Panel Upgrade <ExternalLink className="w-3 h-3" />
+            <a href="https://wellpumpreplacementoverlandparkks.netlify.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-blue-500 hover:bg-slate-800 transition-all duration-300">
+              Well Pump Replacement <ExternalLink className="w-3 h-3" />
             </a>
           </div>
         </div>
 
         {/* Bottom Bar */}
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
-          <p>© {currentYear} Marshall Hot Tub Electricians. All rights reserved.</p>
+          <p>© {currentYear} Albuquerque Leak Detection Pros. All rights reserved.</p>
           <div className="flex gap-6">
-            <span>Hot tub electrical hookup Marshall MI</span>
+            <span>Leak detection Albuquerque NM</span>
           </div>
         </div>
       </div>

@@ -7,36 +7,36 @@ import {
 
 const faqs = [
   {
-    question: "Do I need a permit for hot tub electrical installation in Marshall?",
-    answer: "Yes, electrical permits are required for all hot tub installations in Calhoun County. We handle the complete permit process including application, inspections, and code compliance to ensure your installation meets Michigan electrical standards."
+    question: "How do I know if I have a hidden water leak?",
+    answer: "Common signs include unexpectedly high water bills, damp spots on walls or floors, mold growth, musty odors, the sound of running water when all fixtures are off, and unusually green patches in your yard. If you notice any of these signs in your Albuquerque property, call us immediately for professional leak detection."
   },
   {
-    question: "How long does hot tub electrical installation take?",
-    answer: "Most hot tub electrical hookups can be completed in 4-6 hours for new installations. Existing hot tub upgrades typically take 2-3 hours. The exact time depends on site conditions, panel capacity, and permit requirements."
+    question: "How long does leak detection take?",
+    answer: "Most leak detection services can be completed in 2-4 hours. The exact time depends on the complexity of the leak location and the detection methods required. Underground leaks or slab leaks may take longer but our advanced equipment provides accurate results efficiently."
   },
   {
-    question: "What electrical requirements do hot tubs have?",
-    answer: "Hot tubs require dedicated 220V circuits with GFCI protection. Typical amperage ranges from 30-50 amps depending on tub size and features. We assess your electrical panel capacity and install proper wiring, conduit, and disconnect switches."
+    question: "What methods do you use for leak detection?",
+    answer: "We use advanced technology including acoustic listening devices, thermal imaging cameras, pressure testing equipment, and electronic leak locators. Our methods are non-invasive and can pinpoint leaks behind walls, under slabs, or underground without causing property damage."
   },
   {
-    question: "Can I install my own hot tub electrical system?",
-    answer: "While DIY installation is possible, we strongly recommend hiring licensed electricians. Hot tub electrical work involves high voltage, GFCI requirements, and permit compliance. Professional installation ensures safety, code compliance, and warranty protection."
+    question: "Can you detect leaks without breaking walls or floors?",
+    answer: "Yes, our advanced leak detection technology allows us to locate most leaks without damaging your property. We use acoustic sensors, thermal imaging, and electronic equipment to pinpoint exact leak locations. When excavation is necessary, we minimize disruption and restore affected areas."
   },
   {
-    question: "How much does hot tub electrical hookup cost in Marshall?",
-    answer: "Costs vary based on installation complexity, distance from electrical panel, and permit requirements. Simple installations start around $800-1,200, while complex setups with panel upgrades can range from $1,500-3,000. We provide free detailed estimates."
+    question: "How much does leak detection cost in Albuquerque?",
+    answer: "Basic leak detection starts around $150-300 for initial assessment. Advanced detection including comprehensive system analysis ranges from $300-600. Emergency service calls have a $100 trip fee. We provide free estimates and detailed reporting of all findings."
   },
   {
-    question: "Do you offer emergency hot tub electrical repair?",
-    answer: "Yes, we provide 24/7 emergency electrical repair services throughout Marshall and Calhoun County. Electrical issues affecting hot tub safety require immediate attention. Call (877) 792-1410 anytime for emergency service."
+    question: "Do you offer emergency leak detection services?",
+    answer: "Yes, we provide 24/7 emergency leak detection services throughout Albuquerque and Bernalillo County. Water leaks can cause significant damage quickly. Call (877) 792-1410 anytime for immediate emergency response."
   },
   {
-    question: "What's included in your hot tub electrical service?",
-    answer: "Our complete service includes site assessment, permit processing, electrical panel evaluation, proper wiring installation, GFCI protection, grounding, weatherproof connections, and final inspection. We ensure full code compliance and safe operation."
+    question: "What types of leaks can you detect?",
+    answer: "We detect all types of water leaks including underground supply line leaks, slab foundation leaks, irrigation system leaks, pipe joint failures, fixture leaks, and commercial plumbing leaks. Our equipment works on various pipe materials including copper, PVC, PEX, and galvanized steel."
   },
   {
-    question: "How do I prepare for hot tub electrical installation?",
-    answer: "Clear access to your electrical panel and hot tub location. Ensure the area is dry and safe for work. Have your hot tub's electrical specifications available. We handle everything else including permits, materials, and cleanup."
+    question: "Do you help with insurance claims for water damage?",
+    answer: "Yes, we provide professional documentation including detailed leak reports, photographic evidence, and repair cost estimates for insurance claims. Our certified reports help streamline the claims process and ensure proper compensation for water damage repairs."
   }
 ];
 
@@ -47,10 +47,10 @@ const FAQ = () => {
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-              Hot Tub Electrical FAQs
+              Leak Detection FAQs
             </h2>
             <p className="text-lg text-slate-600">
-              Common questions about hot tub electrical installation services in Marshall, MI.
+              Common questions about leak detection services in Albuquerque, NM.
             </p>
           </div>
 

@@ -1,53 +1,53 @@
-import { Zap, Home, Wrench, Shield, Settings, ThermometerSun, Clock, DollarSign } from "lucide-react";
+import { Droplets, Home, Wrench, Shield, Settings, AlertTriangle, Clock, DollarSign } from "lucide-react";
 
 const services = [
   {
-    icon: Zap,
-    title: "Hot Tub Electrical Hookup",
-    description: "Complete 220V electrical installation for new and existing hot tubs in Marshall homes. Professional wiring with GFCI protection for safe spa operation.",
-    link: "#hottub-info"
+    icon: Droplets,
+    title: "Water Leak Detection",
+    description: "Advanced leak detection using acoustic listening devices, thermal imaging, and pressure testing to locate hidden water leaks in Albuquerque properties without damaging walls or floors.",
+    link: "#leak-info"
   },
   {
     icon: Shield,
-    title: "GFCI Spa Wiring",
-    description: "Ground Fault Circuit Interrupter installation required for all hot tubs. Protects against electrical shock and meets Michigan electrical codes.",
-    link: "#hottub-info"
+    title: "Underground Leak Detection",
+    description: "Specialized equipment to detect leaks in buried water lines, irrigation systems, and underground plumbing. Pinpoint accuracy minimizes excavation and property damage.",
+    link: "#leak-info"
   },
   {
     icon: Settings,
-    title: "Electrical Permit Assistance",
-    description: "Full permit application and inspection coordination for hot tub electrical installations. We handle all paperwork with Calhoun County building department.",
-    link: "#hottub-info"
+    title: "Slab Leak Detection",
+    description: "Expert detection of leaks beneath concrete slabs using advanced technology. We locate exact leak positions to minimize foundation drilling and repair costs.",
+    link: "#leak-info"
   },
   {
     icon: Wrench,
-    title: "Existing Hot Tub Upgrades",
-    description: "Upgrade older hot tub electrical systems to current safety standards. GFCI retrofitting and panel capacity improvements for enhanced safety.",
-    link: "#hottub-info"
+    title: "Pipe Inspection Services",
+    description: "Comprehensive pipe condition assessment using video inspection cameras and pressure testing. Identify weak spots and potential failure points before major leaks occur.",
+    link: "#leak-info"
   },
   {
-    icon: ThermometerSun,
-    title: "Outdoor Electrical Solutions",
-    description: "Weatherproof electrical connections and conduit installation for outdoor hot tub setups. Proper grounding and protection from Michigan winters.",
-    link: "#hottub-info"
+    icon: AlertTriangle,
+    title: "Emergency Leak Response",
+    description: "24/7 emergency leak detection services for urgent situations. Fast response to minimize water damage and prevent further property destruction.",
+    link: "#leak-info"
   },
   {
     icon: Home,
-    title: "New Construction Wiring",
-    description: "Pre-planning electrical infrastructure for hot tubs during home construction. Rough-in services and dedicated circuit installation.",
-    link: "#hottub-info"
+    title: "Commercial Leak Detection",
+    description: "Specialized leak detection services for Albuquerque businesses, restaurants, and industrial facilities. Minimize operational disruption and protect valuable equipment.",
+    link: "#leak-info"
   },
   {
     icon: Clock,
-    title: "24/7 Emergency Service",
-    description: "Emergency electrical repairs for hot tub malfunctions. Fast response to restore safe spa operation when electrical issues arise.",
-    link: "#hottub-info"
+    title: "Preventive Leak Assessment",
+    description: "Annual leak detection inspections for older properties and high-risk systems. Catch small problems before they become expensive disasters.",
+    link: "#leak-info"
   },
   {
     icon: DollarSign,
-    title: "Free Cost Estimates",
-    description: "Detailed written estimates for all hot tub electrical projects. Transparent pricing with no hidden fees. Competitive rates for Marshall homeowners.",
-    link: "#hottub-info"
+    title: "Insurance Claim Assistance",
+    description: "Professional documentation and reporting for insurance claims. Detailed leak reports with photographic evidence and repair cost estimates.",
+    link: "#leak-info"
   },
 ];
 
@@ -57,10 +57,10 @@ const Services = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-            Hot Tub Electrical Services
+            Leak Detection Services
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Professional hot tub electrical installation and spa wiring services for Marshall homes and businesses. Expert electrical solutions for safe, code-compliant hot tub operation.
+            Professional leak detection and water leak services for Albuquerque homes and businesses. Expert leak detection solutions using advanced technology for accurate results.
           </p>
         </div>
 
@@ -73,10 +73,10 @@ const Services = () => {
                 className="group bg-slate-50 border border-slate-100 rounded-xl p-6 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer"
               >
                 <a href={service.link}>
-                  <div className="w-12 h-12 rounded-lg bg-orange-100 flex items-center justify-center mb-4 group-hover:bg-orange-600 transition-colors">
-                    <Icon className="w-6 h-6 text-orange-600 group-hover:text-white transition-colors" />
+                  <div className="w-12 h-12 rounded-lg bg-blue-100 flex items-center justify-center mb-4 group-hover:bg-blue-600 transition-colors">
+                    <Icon className="w-6 h-6 text-blue-600 group-hover:text-white transition-colors" />
                   </div>
-                  <h3 className="text-lg font-heading font-bold text-slate-900 mb-2 group-hover:text-orange-600 transition-colors">
+                  <h3 className="text-lg font-heading font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">
                     {service.title}
                   </h3>
                   <p className="text-slate-600 text-sm leading-relaxed">
