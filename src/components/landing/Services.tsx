@@ -1,53 +1,53 @@
-import { Wrench, Home, Settings, Shield, AlertTriangle, Clock, DollarSign, RotateCcw, Droplets } from "lucide-react";
+import { Wrench, Home, Settings, Shield, AlertTriangle, Clock, DollarSign, RotateCcw, Zap } from "lucide-react";
 
 const services = [
   {
     icon: Wrench,
-    title: "Salt-Based Water Softener Installation",
-    description: "Traditional ion-exchange systems that effectively remove calcium and magnesium ions from your water supply. Ideal for homes with very hard water in the Omaha area.",
-    link: "#water-softener-info"
+    title: "Residential Hydro Jetting",
+    description: "High-pressure water jetting services for residential properties in Cheyenne. Clear clogs, buildup, and blockages from your home's plumbing system.",
+    link: "#hydro-jetting-info"
   },
   {
     icon: Shield,
-    title: "Salt-Free Water Conditioner Installation",
-    description: "Alternative conditioning systems that don't add sodium to your water. Perfect for health-conscious homeowners who still want hard water treatment benefits.",
-    link: "#water-softener-info"
+    title: "Commercial Pipe Cleaning",
+    description: "Professional hydro jetting services for businesses, restaurants, and commercial facilities throughout Cheyenne and Wyoming.",
+    link: "#hydro-jetting-info"
   },
   {
     icon: Settings,
-    title: "Whole House Water Softener Systems",
-    description: "Complete home water softening solutions that treat water at the point of entry. Protect all fixtures and appliances from hard water damage in Omaha homes.",
-    link: "#water-softener-info"
+    title: "Sewer Line Hydro Jetting",
+    description: "Advanced sewer line cleaning using high-pressure water jetting to remove roots, buildup, and blockages from main sewer lines.",
+    link: "#hydro-jetting-info"
   },
   {
-    icon: Droplets,
-    title: "Water Softener Maintenance",
-    description: "Regular maintenance services to keep your water softener operating at peak efficiency. Extend system life and maintain optimal performance with scheduled care.",
-    link: "#water-softener-info"
+    icon: Zap,
+    title: "Preventative Maintenance",
+    description: "Regular hydro jetting maintenance to prevent major clogs and extend the life of your plumbing system in Wyoming's challenging conditions.",
+    link: "#hydro-jetting-info"
   },
   {
     icon: Home,
-    title: "Commercial Water Softening",
-    description: "Specialized water softening systems for Omaha businesses, restaurants, and commercial facilities. Protect equipment and improve efficiency in commercial operations.",
-    link: "#water-softener-info"
+    title: "Emergency Drain Clearing",
+    description: "24/7 emergency hydro jetting services for urgent drain and sewer line blockages in the Cheyenne area.",
+    link: "#hydro-jetting-info"
   },
   {
-    icon: RotateCcw,
-    title: "Water Softener Repair",
-    description: "Expert repair services for all makes and models of water softeners. Troubleshooting and fixing common issues to restore optimal system performance.",
-    link: "#water-softener-info"
+    icon: AlertTriangle,
+    title: "Root Intrusion Removal",
+    description: "Specialized hydro jetting techniques to remove tree roots and organic buildup that commonly affect Wyoming properties.",
+    link: "#hydro-jetting-info"
   },
   {
     icon: Clock,
-    title: "Same-Day Installation",
-    description: "Reliable same-day water softener installation services for urgent situations. Fast scheduling and professional installation to minimize disruption to your daily routine.",
-    link: "#water-softener-info"
+    title: "Same-Day Service",
+    description: "Reliable same-day hydro jetting services for urgent situations. Fast scheduling and professional service to minimize disruption to your daily routine.",
+    link: "#hydro-jetting-info"
   },
   {
     icon: DollarSign,
     title: "Free Cost Estimates",
-    description: "Detailed written estimates for all water softener installation projects. Transparent pricing with no hidden fees. Competitive rates for Omaha homeowners and businesses.",
-    link: "#water-softener-info"
+    description: "Detailed written estimates for all hydro jetting projects. Transparent pricing with no hidden fees. Competitive rates for Cheyenne homeowners and businesses.",
+    link: "#hydro-jetting-info"
   },
 ];
 
@@ -57,10 +57,10 @@ const Services = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-            Water Softener Installation Services
+            Hydro Jetting Services
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Professional water softener installation and maintenance services for Omaha homes and businesses. Expert water treatment solutions for hard water problems.
+            Professional hydro jetting and high-pressure pipe cleaning services for Cheyenne homes and businesses. Expert drain clearing and preventative maintenance solutions.
           </p>
         </div>
 

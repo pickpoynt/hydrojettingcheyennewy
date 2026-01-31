@@ -4,40 +4,40 @@ const reasons = [
   {
     icon: Shield,
     title: "Licensed Plumbers",
-    description: "Our water softener installation technicians are licensed Nebraska plumbers with specialized training in water treatment systems. We follow strict safety protocols and local building codes for proper installation."
+    description: "Our hydro jetting technicians are licensed Wyoming plumbers with specialized training in high-pressure water systems. We follow strict safety protocols and local building codes for proper pipe cleaning."
   },
   {
     icon: Wrench,
-    title: "Water Treatment Experts",
-    description: "We specialize in all types of water softening systems including salt-based, salt-free, and whole-house solutions. Our team understands the critical importance of proper water treatment for appliance protection and health."
+    title: "Pipe Cleaning Experts",
+    description: "We specialize in all types of hydro jetting services including residential, commercial, and sewer line cleaning. Our team understands the critical importance of proper high-pressure cleaning techniques."
   },
   {
     icon: Home,
-    title: "Omaha Community Focused",
-    description: "We understand Omaha's unique water challenges, from high mineral content to seasonal variations. Our local expertise ensures solutions tailored to Nebraska water conditions."
+    title: "Cheyenne Community Focused",
+    description: "We understand Cheyenne's unique plumbing challenges, from mineral buildup to freezing conditions. Our local expertise ensures solutions tailored to Wyoming's harsh environment."
   },
   {
     icon: HardHat,
-    title: "Professional Installation",
-    description: "We provide reliable water softener installation services with emphasis on quality craftsmanship. Fast scheduling and professional installation to minimize disruption to your daily routine."
+    title: "Advanced Equipment",
+    description: "State-of-the-art hydro jetting equipment using up to 4000 PSI water pressure for effective pipe cleaning. Our technology ensures thorough clearing of even the toughest blockages."
   },
   {
     icon: DollarSign,
     title: "Transparent Pricing",
-    description: "We provide detailed written estimates before work begins with no hidden fees. Our competitive pricing includes all materials, labor, and permits for complete water softener installation services."
+    description: "We provide detailed written estimates before work begins with no hidden fees. Our competitive pricing includes all materials, labor, and permits for complete hydro jetting services."
   },
   {
     icon: Clock,
     title: "Reliable Service",
-    description: "We respect your time with punctual appointments and efficient water softener installation services. Most installations can be completed in one visit, with immediate testing to ensure proper operation."
+    description: "We respect your time with punctual appointments and efficient hydro jetting services. Most jobs can be completed in one visit, with immediate testing to ensure proper operation."
   }
 ];
 
 const stats = [
-  { number: "500+", label: "Water Softeners Installed" },
+  { number: "1000+", label: "Pipes Cleaned" },
   { number: "100%", label: "Licensed Plumbers" },
   { number: "Same-Day", label: "Service Available" },
-  { number: "Local", label: "Omaha" }
+  { number: "Local", label: "Cheyenne" }
 ];
 
 const WhyUs = () => {
@@ -46,10 +46,10 @@ const WhyUs = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-            Why Omaha Chooses Our Water Softener Installation Services
+            Why Cheyenne Chooses Our Hydro Jetting Services
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Combining water treatment expertise with local knowledge to deliver reliable water softener installation services that keep Omaha families and businesses water systems running smoothly.
+            Combining high-pressure cleaning expertise with local knowledge to deliver reliable hydro jetting services that keep Cheyenne families and businesses plumbing systems running smoothly.
           </p>
         </div>
 

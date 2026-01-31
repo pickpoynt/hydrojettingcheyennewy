@@ -13,12 +13,12 @@ const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const services = [
-    { name: "Salt-Based Water Softener Installation", href: "#water-softener-info" },
-    { name: "Salt-Free Water Conditioner Installation", href: "#water-softener-info" },
-    { name: "Whole House Water Softener Systems", href: "#water-softener-info" },
-    { name: "Water Softener Maintenance", href: "#water-softener-info" },
-    { name: "Commercial Water Softening", href: "#water-softener-info" },
-    { name: "Water Softener Repair", href: "#water-softener-info" },
+    { name: "Residential Hydro Jetting", href: "#hydro-jetting-info" },
+    { name: "Commercial Pipe Cleaning", href: "#hydro-jetting-info" },
+    { name: "Sewer Line Hydro Jetting", href: "#hydro-jetting-info" },
+    { name: "Preventative Maintenance", href: "#hydro-jetting-info" },
+    { name: "Emergency Drain Clearing", href: "#hydro-jetting-info" },
+    { name: "Root Intrusion Removal", href: "#hydro-jetting-info" },
   ];
 
   return (

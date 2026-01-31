@@ -6,24 +6,24 @@ const Footer = () => {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "Water softener installation Omaha NE | Omaha Water Softener Installation Pros",
-    "image": "/water_softener_installation_hero.jpg",
+    "name": "Hydro jetting Cheyenne WY | Cheyenne Hydro Jetting Services",
+    "image": "/hydro_jetting_hero.jpg",
     "telephone": "8777921410",
-    "email": "service@omahawatersoftenerpros.com",
+    "email": "service@cheyennehydrojetting.com",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Main Street",
-      "addressLocality": "Omaha",
-      "addressRegion": "NE",
+      "addressLocality": "Cheyenne",
+      "addressRegion": "WY",
       "postalCode": "50301",
       "addressCountry": "US"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": "41.257160",
-      "longitude": "-95.995102"
+      "latitude": "41.139981",
+      "longitude": "-104.820246"
     },
-    "url": "https://water-softener-installation-omaha-ne.com",
+    "url": "https://hydro-jetting-cheyenne-wy.com",
     "priceRange": "$$",
     "openingHoursSpecification": [
       {
@@ -36,22 +36,22 @@ const Footer = () => {
     "sameAs": [],
     "areaServed": {
       "@type": "City",
-      "name": "Omaha",
+      "name": "Cheyenne",
       "containedInPlace": {
         "@type": "State",
-        "name": "Nebraska"
+        "name": "Wyoming"
       }
     },
-    "description": "Professional water softener installation and maintenance services in Omaha, Nebraska. We provide expert water softener installation, repair, and maintenance for residential and commercial properties throughout the Omaha metro area.",
+    "description": "Professional hydro jetting services in Cheyenne, Wyoming. We provide expert high-pressure pipe cleaning, drain clearing, and preventative maintenance for residential and commercial properties throughout the Cheyenne metro area.",
     "services": [
-      "Water softener installation Omaha NE",
-      "Water softener repair Omaha",
-      "Salt-based water softener systems",
-      "Salt-free water conditioning",
-      "Whole house water softener installation",
-      "Commercial water softening",
-      "Water softener maintenance",
-      "24/7 emergency water treatment service"
+      "Hydro jetting Cheyenne WY",
+      "Pipe cleaning Cheyenne",
+      "Drain clearing Wyoming",
+      "Sewer line cleaning Cheyenne",
+      "Commercial hydro jetting Wyoming",
+      "Root intrusion removal",
+      "Preventative maintenance",
+      "24/7 emergency pipe cleaning service"
     ]
   };
 
@@ -67,14 +67,14 @@ const Footer = () => {
               <div className="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center">
                 <span className="text-white font-heading font-bold text-lg">OWS</span>
               </div>
-              <span className="font-heading font-bold text-lg">Omaha Water Softener Installation Pros</span>
+              <span className="font-heading font-bold text-lg">Cheyenne Hydro Jetting Services</span>
             </div>
             <p className="text-slate-400 mb-4 text-sm leading-relaxed">
-              Professional water softener installation services for Omaha and surrounding areas. We provide expert water softener installation, repair, and maintenance solutions to keep your water systems running smoothly.
+              Professional hydro jetting services for Cheyenne and surrounding areas. We provide expert high-pressure pipe cleaning, drain clearing, and maintenance solutions to keep your plumbing systems running smoothly.
             </p>
             <div className="flex items-center gap-2 text-blue-500">
               <Shield className="w-4 h-4" />
-              <span className="text-sm font-medium">Licensed NE Plumbers</span>
+              <span className="text-sm font-medium">Licensed WY Plumbers</span>
             </div>
           </div>
 
@@ -82,12 +82,12 @@ const Footer = () => {
           <div>
             <h3 className="font-heading font-bold text-lg mb-4">Our Services</h3>
             <ul className="space-y-2 text-slate-400 text-sm">
-              <li>Salt-Based Water Softener Installation</li>
-              <li>Salt-Free Water Conditioner Installation</li>
-              <li>Whole House Water Softener Systems</li>
-              <li>Water Softener Maintenance</li>
-              <li>Commercial Water Softening</li>
-              <li>Water Softener Repair</li>
+              <li>Residential Hydro Jetting</li>
+              <li>Commercial Pipe Cleaning</li>
+              <li>Sewer Line Hydro Jetting</li>
+              <li>Preventative Maintenance</li>
+              <li>Emergency Drain Clearing</li>
+              <li>Root Intrusion Removal</li>
             </ul>
           </div>
 
@@ -101,11 +101,11 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-blue-500" />
-                <a href="mailto:service@omahawatersoftenerpros.com" className="hover:text-white transition-colors">service@omahawatersoftenerpros.com</a>
+                <a href="mailto:service@cheyennehydrojetting.com" className="hover:text-white transition-colors">service@cheyennehydrojetting.com</a>
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-blue-500 mt-0.5" />
-                <span>Omaha, Nebraska<br />Douglas County</span>
+                <span>Cheyenne, Wyoming<br />Laramie County</span>
               </li>
               <li className="flex items-center gap-2">
                 <Clock className="w-4 h-4 text-blue-500" />
@@ -118,14 +118,14 @@ const Footer = () => {
           <div>
             <h3 className="font-heading font-bold text-lg mb-4">Service Areas</h3>
             <ul className="space-y-1 text-slate-400 text-sm">
-              <li>Omaha, NE</li>
-              <li>Bellevue, NE</li>
-              <li>La Vista, NE</li>
-              <li>Papillion, NE</li>
-              <li>Germantown, NE</li>
-              <li>Fremont, NE</li>
-              <li>Hastings, NE</li>
-              <li>Norfolk, NE</li>
+              <li>Cheyenne, WY</li>
+              <li>Laramie, WY</li>
+              <li>Casper, WY</li>
+              <li>Gillette, WY</li>
+              <li>Rock Springs, WY</li>
+              <li>Sheridan, WY</li>
+              <li>Green River, WY</li>
+              <li>Evanston, WY</li>
             </ul>
           </div>
         </div>
@@ -151,9 +151,9 @@ const Footer = () => {
 
         {/* Bottom Bar */}
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
-          <p>© {currentYear} Omaha Water Softener Installation Pros. All rights reserved.</p>
+          <p>© {currentYear} Cheyenne Hydro Jetting Services. All rights reserved.</p>
           <div className="flex gap-6">
-            <span>Water softener installation Omaha NE</span>
+            <span>Hydro jetting Cheyenne WY</span>
           </div>
         </div>
       </div>

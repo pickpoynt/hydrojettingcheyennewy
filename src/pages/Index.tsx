@@ -2,7 +2,7 @@ import Header from "@/components/landing/Header";
 import Hero from "@/components/landing/Hero";
 import Services from "@/components/landing/Services";
 import WhyUs from "@/components/landing/WhyUs";
-import WaterSoftenerInstallationInfo from "@/components/landing/WaterSoftenerInstallationInfo";
+import HydroJettingInfo from "@/components/landing/HydroJettingInfo";
 import FAQ from "@/components/landing/FAQ";
 import Contact from "@/components/landing/Contact";
 import Footer from "@/components/landing/Footer";
@@ -13,82 +13,82 @@ const Index = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Water softener installation Omaha NE | Omaha Water Softener Installation Pros</title>
-        <meta name="description" content="Professional water softener installation services in Omaha, Nebraska. Expert water softener installation, repair, and maintenance for residential and commercial properties. Licensed plumbers serving Omaha metro area. Call (877) 792-1410." />
-        <meta name="keywords" content="water softener installation Omaha NE, water softener system Omaha, hard water treatment Nebraska, water conditioner installation Omaha, salt-based water softener Omaha, whole house water softener Omaha" />
-        <link rel="canonical" href="https://water-softener-installation-omaha-ne.com/" />
+        <title>Hydro jetting Cheyenne WY | Cheyenne Hydro Jetting Services</title>
+        <meta name="description" content="Professional hydro jetting services in Cheyenne, Wyoming. Expert high-pressure pipe cleaning, drain clearing, and preventative maintenance for residential and commercial properties. Licensed plumbers serving Cheyenne metro area. Call (877) 792-1410." />
+        <meta name="keywords" content="hydro jetting Cheyenne WY, pipe cleaning Cheyenne, drain clearing Wyoming, high pressure water jetting, sewer line cleaning Cheyenne, commercial hydro jetting Wyoming" />
+        <link rel="canonical" href="https://hydro-jetting-cheyenne-wy.com/" />
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
-            "name": "Omaha Water Softener Installation Pros",
-            "image": "/water_softener_installation_hero.jpg",
+            "name": "Cheyenne Hydro Jetting Services",
+            "image": "/hydro_jetting_hero.jpg",
             "telephone": "+1-877-792-1410",
             "address": {
               "@type": "PostalAddress",
-              "addressLocality": "Omaha",
-              "addressRegion": "NE",
-              "postalCode": "68101",
+              "addressLocality": "Cheyenne",
+              "addressRegion": "WY",
+              "postalCode": "82001",
               "addressCountry": "US"
             },
             "geo": {
               "@type": "GeoCoordinates",
-              "latitude": "41.2565",
-              "longitude": "-95.9345"
+              "latitude": "41.139981",
+              "longitude": "-104.820246"
             },
             "openingHours": "Mo-Su 00:00-23:59",
             "serviceArea": {
               "@type": "Place",
-              "name": "Omaha, Nebraska"
+              "name": "Cheyenne, Wyoming"
             },
             "priceRange": "$$",
-            "description": "Professional water softener installation and maintenance services in Omaha, Nebraska. We provide expert water softener installation, repair, and maintenance for residential and commercial properties throughout the Omaha metro area."
+            "description": "Professional hydro jetting services in Cheyenne, Wyoming. We provide expert high-pressure pipe cleaning, drain clearing, and preventative maintenance for residential and commercial properties throughout the Cheyenne metro area."
           })}
         </script>
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Service",
-            "serviceType": "Water Softener Installation",
+            "serviceType": "Hydro Jetting",
             "provider": {
               "@type": "LocalBusiness",
-              "name": "Omaha Water Softener Installation Pros",
+              "name": "Cheyenne Hydro Jetting Services",
               "telephone": "+1-877-792-1410"
             },
             "areaServed": {
               "@type": "Place",
-              "name": "Omaha, Nebraska"
+              "name": "Cheyenne, Wyoming"
             },
             "hasOfferCatalog": {
               "@type": "OfferCatalog",
-              "name": "Water Softener Installation Services",
+              "name": "Hydro Jetting Services",
               "itemListElement": [
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Salt-Based Water Softener Installation"
+                    "name": "Residential Hydro Jetting"
                   }
                 },
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Salt-Free Water Conditioner Installation"
+                    "name": "Commercial Pipe Cleaning"
                   }
                 },
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Whole House Water Softener Systems"
+                    "name": "Sewer Line Hydro Jetting"
                   }
                 },
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Water Softener Maintenance"
+                    "name": "Preventative Maintenance"
                   }
                 }
               ]
@@ -97,23 +97,23 @@ const Index = () => {
         </script>
 
         {/* Open Graph Tags */}
-        <meta property="og:title" content="Water softener installation Omaha NE | Omaha Water Softener Installation Pros" />
-        <meta property="og:description" content="Professional water softener installation services in Omaha, Nebraska. Expert water softener installation and hard water treatment solutions." />
+        <meta property="og:title" content="Hydro jetting Cheyenne WY | Cheyenne Hydro Jetting Services" />
+        <meta property="og:description" content="Professional hydro jetting services in Cheyenne, Wyoming. Expert high-pressure pipe cleaning and drain clearing solutions." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://water-softener-installation-omaha-ne.com/" />
-        <meta property="og:image" content="/water_softener_installation_hero.jpg" />
+        <meta property="og:url" content="https://hydro-jetting-cheyenne-wy.com/" />
+        <meta property="og:image" content="/hydro_jetting_hero.jpg" />
 
         {/* Twitter Tags */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Water softener installation Omaha NE | Omaha Water Softener Installation Pros" />
-        <meta name="twitter:description" content="Professional water softener installation services in Omaha NE. Expert water softener installation and hard water treatment solutions. Call (877) 792-1410." />
-        <meta name="twitter:image" content="/water_softener_installation_hero.jpg" />
+        <meta name="twitter:title" content="Hydro jetting Cheyenne WY | Cheyenne Hydro Jetting Services" />
+        <meta name="twitter:description" content="Professional hydro jetting services in Cheyenne WY. Expert high-pressure pipe cleaning and drain clearing solutions. Call (877) 792-1410." />
+        <meta name="twitter:image" content="/hydro_jetting_hero.jpg" />
       </Helmet>
       <Header />
       <Hero />
       <Services />
       <WhyUs />
-      <WaterSoftenerInstallationInfo />
+      <HydroJettingInfo />
       <FAQ />
       <Contact />
       <Footer />

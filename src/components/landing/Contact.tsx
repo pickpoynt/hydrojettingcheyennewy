@@ -8,10 +8,10 @@ const Contact = () => {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
-              Professional Water Softener Installation Service for Omaha
+              Professional Hydro Jetting Service for Cheyenne
             </h2>
             <p className="text-lg text-slate-300">
-              Contact us for professional water softener installation and water treatment maintenance
+              Contact us for professional hydro jetting and high-pressure pipe cleaning services
             </p>
           </div>
 
@@ -27,7 +27,7 @@ const Contact = () => {
                   <a href="tel:8777921410" className="text-blue-400 text-xl font-bold hover:text-blue-300 transition-colors">
                     (877) 792-1410
                   </a>
-                  <p className="text-slate-400 text-sm mt-1">Professional Water Softener Installation Service</p>
+                  <p className="text-slate-400 text-sm mt-1">Professional Hydro Jetting Service</p>
                 </div>
               </div>
 
@@ -37,8 +37,8 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-heading font-bold text-lg mb-1">Service Area</h3>
-                  <p className="text-slate-300">Omaha, Nebraska</p>
-                  <p className="text-slate-400 text-sm mt-1">Douglas County & Surrounding Areas</p>
+                  <p className="text-slate-300">Cheyenne, Wyoming</p>
+                  <p className="text-slate-400 text-sm mt-1">Laramie County & Surrounding Areas</p>
                 </div>
               </div>
 
@@ -59,7 +59,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-heading font-bold text-lg mb-1">Certified & Licensed</h3>
-                  <p className="text-slate-300">Nebraska Licensed Plumbers</p>
+                  <p className="text-slate-300">Wyoming Licensed Plumbers</p>
                   <p className="text-slate-400 text-sm mt-1">Full liability coverage for your protection</p>
                 </div>
               </div>

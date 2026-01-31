@@ -7,36 +7,36 @@ import {
 
 const faqs = [
   {
-    question: "How do I know if my home needs a water softener?",
-    answer: "Common signs include soap scum buildup, spots on dishes and glassware, stiff laundry, dry skin and hair, and reduced effectiveness of soaps and detergents. You may also notice scale buildup in pipes, water heaters, and appliances. If you notice these issues in your Omaha home, call us for professional water softener installation."
+    question: "How do I know if my pipes need hydro jetting?",
+    answer: "Common signs include slow drains, gurgling sounds, frequent clogs, sewage backups, and foul odors. If you notice these issues in your Cheyenne home, call us for professional hydro jetting services to clear your pipes effectively."
   },
   {
-    question: "How long does water softener installation take?",
-    answer: "Most water softener installations can be completed in 2-4 hours depending on complexity. Basic systems take less time, while whole-house systems or custom installations may take longer. We work efficiently to minimize disruption to your daily routine."
+    question: "How long does hydro jetting take?",
+    answer: "Most hydro jetting jobs can be completed in 1-3 hours depending on complexity. Basic residential jobs take less time, while commercial or severe blockage cases may take longer. We work efficiently to minimize disruption to your daily routine."
   },
   {
-    question: "What types of water softeners do you install?",
-    answer: "We install various systems including traditional salt-based ion exchange softeners, salt-free water conditioners, magnetic systems, and reverse osmosis options. Our Omaha team helps you select the best solution based on your water hardness, usage, and preferences."
+    question: "What types of blockages can hydro jetting clear?",
+    answer: "Hydro jetting effectively removes grease, mineral buildup, tree roots, sediment, soap scum, and organic matter from pipes. Our high-pressure water systems can handle even the toughest blockages in Cheyenne's plumbing systems."
   },
   {
-    question: "Can I install a water softener myself?",
-    answer: "While DIY installation is possible, professional installation ensures proper sizing, correct plumbing connections, and optimal performance. Improper installation can lead to leaks, poor performance, and voided warranties. Our Omaha plumbers guarantee quality installation."
+    question: "Is hydro jetting safe for my pipes?",
+    answer: "Yes, when performed by licensed professionals, hydro jetting is safe for most pipe materials including PVC, copper, and cast iron. Our Cheyenne team uses appropriate pressure settings and techniques for your specific plumbing system."
   },
   {
-    question: "How much does water softener installation cost in Omaha?",
-    answer: "Basic water softener installation starts around $400-800 for standard systems. Premium or high-capacity systems range from $1,000-2,500. Commercial installations typically cost $2,000-5,000. We provide free detailed estimates for all water softener projects in Omaha."
+    question: "How much does hydro jetting cost in Cheyenne?",
+    answer: "Basic residential hydro jetting starts around $300-600 for standard jobs. Commercial or complex jobs range from $800-2,000. Sewer line cleaning typically costs $500-1,500. We provide free detailed estimates for all hydro jetting projects in Cheyenne."
   },
   {
-    question: "Do you offer water softener maintenance services?",
-    answer: "Yes, we provide regular maintenance services throughout Omaha and Douglas County. Proper maintenance extends system life and maintains performance. Call (877) 792-1410 for scheduled maintenance and professional service."
+    question: "Do you offer preventative maintenance services?",
+    answer: "Yes, we provide regular maintenance services throughout Cheyenne and Laramie County. Proper maintenance prevents major clogs and extends plumbing system life. Call (877) 792-1410 for scheduled maintenance and professional service."
   },
   {
-    question: "How often should I add salt to my water softener?",
-    answer: "Salt addition frequency depends on system capacity, water usage, and hardness levels. Most systems need salt added every 6-8 weeks for average family use. Our Omaha team provides specific guidance based on your system and water conditions."
+    question: "How often should I schedule hydro jetting?",
+    answer: "Frequency depends on usage and conditions. Most residential properties benefit from annual hydro jetting. Commercial properties may need quarterly or monthly service. Our Cheyenne team provides specific recommendations based on your plumbing system."
   },
   {
-    question: "How long do water softeners typically last?",
-    answer: "With proper maintenance, quality water softeners typically last 10-15 years. Salt-based systems often last longer than alternative systems. Factors affecting lifespan include water chemistry, usage frequency, and regular maintenance."
+    question: "What makes your hydro jetting equipment different?",
+    answer: "We use state-of-the-art equipment with up to 4000 PSI pressure and specialized nozzles for different applications. Our advanced technology ensures thorough cleaning while being safe for your pipes. Cheyenne's harsh conditions require professional-grade equipment."
   }
 ];
 
@@ -47,10 +47,10 @@ const FAQ = () => {
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-              Water Softener Installation FAQs
+              Hydro Jetting FAQs
             </h2>
             <p className="text-lg text-slate-600">
-              Common questions about water softener installation services in Omaha, NE.
+              Common questions about hydro jetting services in Cheyenne, WY.
             </p>
           </div>
 

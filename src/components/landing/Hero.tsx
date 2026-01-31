@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Phone, Wrench, Shield, Settings, AlertTriangle, Droplets } from "lucide-react";
+import { Phone, Wrench, Shield, Settings, AlertTriangle, Zap } from "lucide-react";
 import React from "react";
 
 interface HeroProps {
@@ -11,12 +11,12 @@ interface HeroProps {
 const Hero = ({
   title = (
     <>
-      Water softener installation Omaha NE
-      <span className="block text-blue-400 mt-2">Omaha Water Softener Installation Pros: Professional Water Treatment Solutions.</span>
+      Hydro jetting Cheyenne WY
+      <span className="block text-blue-400 mt-2">Cheyenne Hydro Jetting Services: Professional High-Pressure Pipe Cleaning.</span>
     </>
   ),
-  subtitle = "Professional water softener installation and maintenance services for Omaha homes and businesses. We provide expert water softener installation, repair, and maintenance. Licensed plumbers serving Omaha metro area.",
-  image = "/water_softener_installation_hero.jpg"
+  subtitle = "Professional hydro jetting and high-pressure pipe cleaning services for Cheyenne homes and businesses. We provide expert drain clearing, sewer line cleaning, and preventative maintenance. Licensed plumbers serving Cheyenne metro area.",
+  image = "/hydro_jetting_hero.jpg"
 }: HeroProps) => {
   return (
     <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
@@ -24,7 +24,7 @@ const Hero = ({
       <div className="absolute inset-0 z-0">
         <img
           src={image}
-          alt="Water softener installation Omaha NE"
+          alt="Hydro jetting Cheyenne WY"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-br from-blue-900/80 to-blue-700/60" />
@@ -35,7 +35,7 @@ const Hero = ({
         <div className="max-w-3xl">
           <div className="animate-fade-in">
             <span className="inline-block px-4 py-2 bg-blue-700/60 border border-blue-400/50 rounded-full text-blue-50 font-bold text-sm mb-6 backdrop-blur-md">
-              Omaha's Trusted Water Experts
+              Cheyenne's Trusted Pipe Cleaning Experts
             </span>
           </div>
 
@@ -63,17 +63,17 @@ const Hero = ({
             </div>
             <div className="flex items-center gap-2">
               <Wrench className="w-5 h-5 text-blue-400" />
-              <span className="font-bold">Water Experts</span>
+              <span className="font-bold">Pipe Cleaning Experts</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-5 h-5 rounded-full bg-blue-600 flex items-center justify-center text-[10px] font-bold text-white">
-                NE
+                WY
               </div>
-              <span className="font-bold">Omaha Local</span>
+              <span className="font-bold">Cheyenne Local</span>
             </div>
             <div className="flex items-center gap-2">
-              <Droplets className="w-5 h-5 text-blue-400" />
-              <span className="font-bold">Hard Water Solutions</span>
+              <Zap className="w-5 h-5 text-blue-400" />
+              <span className="font-bold">High-Pressure Cleaning</span>
             </div>
           </div>
         </div>
