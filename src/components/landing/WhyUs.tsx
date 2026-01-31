@@ -1,43 +1,43 @@
-import { Shield, Droplets, Clock, Home, HardHat, DollarSign } from "lucide-react";
+import { Shield, Wrench, Clock, Home, HardHat, DollarSign } from "lucide-react";
 
 const reasons = [
   {
     icon: Shield,
     title: "Licensed Plumbers",
-    description: "Our leak detection technicians are licensed New Mexico plumbers with specialized training in advanced leak detection technology. We follow strict safety protocols and industry standards for accurate results."
+    description: "Our garbage disposal technicians are licensed Montana plumbers with specialized training in disposal installation and repair. We follow strict safety protocols and local building codes for proper installation."
   },
   {
-    icon: Droplets,
-    title: "Water System Experts",
-    description: "We specialize in leak detection for all types of water systems including residential, commercial, and irrigation. Our team understands the critical importance of early leak detection in Albuquerque's unique conditions."
+    icon: Wrench,
+    title: "Disposal System Experts",
+    description: "We specialize in all types of garbage disposals including residential, commercial, and industrial units. Our team understands the critical importance of proper disposal function for kitchen hygiene and convenience."
   },
   {
     icon: Home,
-    title: "Albuquerque Community Focused",
-    description: "We understand Albuquerque's unique plumbing challenges, from desert climate effects to aging infrastructure. Our local expertise ensures solutions tailored to Bernalillo County properties."
+    title: "Missoula Community Focused",
+    description: "We understand Missoula's unique disposal challenges, from seasonal usage patterns to local permitting requirements. Our local expertise ensures solutions tailored to Missoula County properties."
   },
   {
     icon: HardHat,
     title: "Emergency Response",
-    description: "We provide 24/7 emergency leak detection services because water damage can't wait. Fast response times to locate leaks quickly and minimize property damage."
+    description: "We provide 24/7 emergency garbage disposal services because kitchen disruptions can't wait. Fast response times to restore your disposal function and prevent further kitchen inconvenience."
   },
   {
     icon: DollarSign,
     title: "Transparent Pricing",
-    description: "We provide detailed written estimates before work begins with no hidden fees. Our competitive pricing includes all equipment use and professional consultation for complete leak detection services."
+    description: "We provide detailed written estimates before work begins with no hidden fees. Our competitive pricing includes all materials, labor, and permits for complete disposal services."
   },
   {
     icon: Clock,
     title: "Reliable Service",
-    description: "We respect your time with punctual appointments and efficient leak detection. Most leak locations can be identified in one visit, with immediate reporting of findings and repair recommendations."
+    description: "We respect your time with punctual appointments and efficient disposal services. Most repairs can be completed in one visit, with immediate testing to ensure proper operation."
   }
 ];
 
 const stats = [
-  { number: "500+", label: "Leaks Detected" },
+  { number: "800+", label: "Disposals Serviced" },
   { number: "100%", label: "Licensed Plumbers" },
   { number: "24/7", label: "Emergency Service" },
-  { number: "Local", label: "Albuquerque" }
+  { number: "Local", label: "Missoula" }
 ];
 
 const WhyUs = () => {
@@ -46,10 +46,10 @@ const WhyUs = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-            Why Albuquerque Chooses Our Leak Detection Services
+            Why Missoula Chooses Our Garbage Disposal Services
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Combining leak detection expertise with local knowledge to deliver reliable leak detection services that protect Albuquerque families and businesses from water damage.
+            Combining disposal expertise with local knowledge to deliver reliable garbage disposal services that keep Missoula families and businesses kitchens running smoothly.
           </p>
         </div>
 

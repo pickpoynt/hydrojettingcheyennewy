@@ -2,7 +2,7 @@ import Header from "@/components/landing/Header";
 import Hero from "@/components/landing/Hero";
 import Services from "@/components/landing/Services";
 import WhyUs from "@/components/landing/WhyUs";
-import LeakDetectionInfo from "@/components/landing/LeakDetectionInfo";
+import GarbageDisposalInfo from "@/components/landing/GarbageDisposalInfo";
 import FAQ from "@/components/landing/FAQ";
 import Contact from "@/components/landing/Contact";
 import Footer from "@/components/landing/Footer";
@@ -13,82 +13,82 @@ const Index = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Leak detection Albuquerque NM | Albuquerque Leak Detection Pros</title>
-        <meta name="description" content="Professional leak detection services in Albuquerque, New Mexico. We provide expert water leak detection, pipe inspection, and underground leak locating for residential and commercial properties. Licensed plumbers serving Bernalillo County. Call (877) 792-1410." />
-        <meta name="keywords" content="leak detection Albuquerque NM, water leak detection Albuquerque, underground leak detection Albuquerque, pipe leak detection NM, slab leak detection Albuquerque, acoustic leak detection Albuquerque" />
-        <link rel="canonical" href="https://leak-detection-albuquerque-nm.com/" />
+        <title>Garbage disposal repair Missoula MT | Missoula Garbage Disposal Experts</title>
+        <meta name="description" content="Professional garbage disposal repair services in Missoula, Montana. We provide expert garbage disposal installation, repair, and replacement for residential and commercial properties. Licensed plumbers serving Missoula County. Call (877) 792-1410." />
+        <meta name="keywords" content="garbage disposal repair Missoula MT, garbage disposal installation Missoula, kitchen sink disposal repair Montana, garbage disposal replacement Missoula, clogged garbage disposal Missoula, broken garbage disposal Missoula" />
+        <link rel="canonical" href="https://garbage-disposal-repair-missoula-mt.com/" />
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
-            "name": "Albuquerque Leak Detection Pros",
-            "image": "/leak_detection_hero.jpg",
+            "name": "Missoula Garbage Disposal Experts",
+            "image": "/garbage_disposal_hero.jpg",
             "telephone": "+1-877-792-1410",
             "address": {
               "@type": "PostalAddress",
-              "addressLocality": "Albuquerque",
-              "addressRegion": "NM",
-              "postalCode": "87101",
+              "addressLocality": "Missoula",
+              "addressRegion": "MT",
+              "postalCode": "59801",
               "addressCountry": "US"
             },
             "geo": {
               "@type": "GeoCoordinates",
-              "latitude": "35.0844",
-              "longitude": "-106.6504"
+              "latitude": "46.8721",
+              "longitude": "-114.0010"
             },
             "openingHours": "Mo-Su 00:00-23:59",
             "serviceArea": {
               "@type": "Place",
-              "name": "Albuquerque, New Mexico"
+              "name": "Missoula, Montana"
             },
             "priceRange": "$$",
-            "description": "Professional leak detection and water leak services in Albuquerque, New Mexico. We provide expert leak detection, pipe inspection, and underground leak locating for residential and commercial properties in Bernalillo County."
+            "description": "Professional garbage disposal repair and installation services in Missoula, Montana. We provide expert garbage disposal repair, replacement, and maintenance for residential and commercial properties in Missoula County."
           })}
         </script>
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Service",
-            "serviceType": "Leak Detection",
+            "serviceType": "Garbage Disposal Repair",
             "provider": {
               "@type": "LocalBusiness",
-              "name": "Albuquerque Leak Detection Pros",
+              "name": "Missoula Garbage Disposal Experts",
               "telephone": "+1-877-792-1410"
             },
             "areaServed": {
               "@type": "Place",
-              "name": "Albuquerque, New Mexico"
+              "name": "Missoula, Montana"
             },
             "hasOfferCatalog": {
               "@type": "OfferCatalog",
-              "name": "Leak Detection Services",
+              "name": "Garbage Disposal Services",
               "itemListElement": [
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Water Leak Detection"
+                    "name": "Garbage Disposal Repair"
                   }
                 },
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Underground Leak Detection"
+                    "name": "Garbage Disposal Installation"
                   }
                 },
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Slab Leak Detection"
+                    "name": "Garbage Disposal Replacement"
                   }
                 },
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Pipe Inspection"
+                    "name": "Clogged Disposal Service"
                   }
                 }
               ]
@@ -97,23 +97,23 @@ const Index = () => {
         </script>
 
         {/* Open Graph Tags */}
-        <meta property="og:title" content="Leak detection Albuquerque NM | Albuquerque Leak Detection Pros" />
-        <meta property="og:description" content="Professional leak detection services in Albuquerque, New Mexico. Expert water leak detection and pipe inspection." />
+        <meta property="og:title" content="Garbage disposal repair Missoula MT | Missoula Garbage Disposal Experts" />
+        <meta property="og:description" content="Professional garbage disposal repair services in Missoula, Montana. Expert garbage disposal installation and repair." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://leak-detection-albuquerque-nm.com/" />
-        <meta property="og:image" content="/leak_detection_hero.jpg" />
+        <meta property="og:url" content="https://garbage-disposal-repair-missoula-mt.com/" />
+        <meta property="og:image" content="/garbage_disposal_hero.jpg" />
 
         {/* Twitter Tags */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Leak detection Albuquerque NM | Albuquerque Leak Detection Pros" />
-        <meta name="twitter:description" content="Professional leak detection services in Albuquerque NM. Expert water leak detection and pipe inspection. Call (877) 792-1410." />
-        <meta name="twitter:image" content="/leak_detection_hero.jpg" />
+        <meta name="twitter:title" content="Garbage disposal repair Missoula MT | Missoula Garbage Disposal Experts" />
+        <meta name="twitter:description" content="Professional garbage disposal repair services in Missoula MT. Expert garbage disposal installation and repair. Call (877) 792-1410." />
+        <meta name="twitter:image" content="/garbage_disposal_hero.jpg" />
       </Helmet>
       <Header />
       <Hero />
       <Services />
       <WhyUs />
-      <LeakDetectionInfo />
+      <GarbageDisposalInfo />
       <FAQ />
       <RandomLinks />
       <Contact />

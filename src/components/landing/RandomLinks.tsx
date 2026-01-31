@@ -4,20 +4,20 @@ const RandomLinks = () => {
   // Randomly selected 4 links from the provided list
   const links = [
     {
-      name: "Emergency Slab Leak Detection Naperville",
-      url: "https://emergencyslableakdetectionnapervill.vercel.app/"
+      name: "Freeze Proof Outdoor Faucet Replacement OH",
+      url: "https://freezeproofoutdoorfaucetreplacementoh.netlify.app/"
     },
     {
-      name: "Galvanized Pipe Replacement Akron",
-      url: "https://galvanized-pipe-replacement-akron.lovable.app/"
+      name: "Balcony Drain Leak Detection Service AU",
+      url: "https://balconydrainleakdetectionservicesau.vercel.app/"
     },
     {
-      name: "Tankless Water Heater Descaling Bellevue",
-      url: "https://tanklesswaterheaterdescalingbellevu.vercel.app/"
+      name: "Pot Filler Faucet Installation Round Rock",
+      url: "https://potfillerfaucetinstallationroundroc.vercel.app/"
     },
     {
-      name: "Well Pump Replacement Overland Park KS",
-      url: "https://wellpumpreplacementoverlandparkks.netlify.app/"
+      name: "Knob and Tube Wiring Replacement Savanna",
+      url: "https://knobandtubewiringreplacementsavanna.vercel.app/"
     }
   ];
 

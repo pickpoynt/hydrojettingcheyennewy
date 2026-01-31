@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Phone, Droplets, Shield, Wrench, AlertTriangle } from "lucide-react";
+import { Phone, Wrench, Shield, Settings, AlertTriangle } from "lucide-react";
 import React from "react";
 
 interface HeroProps {
@@ -11,12 +11,12 @@ interface HeroProps {
 const Hero = ({
   title = (
     <>
-      Leak detection Albuquerque NM
-      <span className="block text-blue-400 mt-2">Albuquerque Leak Detection Pros: Advanced Water Leak Solutions.</span>
+      Garbage disposal repair Missoula MT
+      <span className="block text-green-400 mt-2">Missoula Garbage Disposal Experts: Reliable Kitchen Disposal Solutions.</span>
     </>
   ),
-  subtitle = "Professional leak detection and water leak services for Albuquerque homes and businesses. We provide expert leak detection, pipe inspection, and underground leak locating. Licensed plumbers serving Bernalillo County with 24/7 emergency service.",
-  image = "/leak_detection_hero.jpg"
+  subtitle = "Professional garbage disposal repair and installation services for Missoula homes and businesses. We provide expert garbage disposal repair, replacement, and maintenance. Licensed plumbers serving Missoula County with 24/7 emergency service.",
+  image = "/garbage_disposal_hero.jpg"
 }: HeroProps) => {
   return (
     <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
@@ -24,7 +24,7 @@ const Hero = ({
       <div className="absolute inset-0 z-0">
         <img
           src={image}
-          alt="Leak detection Albuquerque NM"
+          alt="Garbage disposal repair Missoula MT"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-slate-900/70" />
@@ -34,8 +34,8 @@ const Hero = ({
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-3xl">
           <div className="animate-fade-in">
-            <span className="inline-block px-4 py-2 bg-blue-700/60 border border-blue-400/50 rounded-full text-blue-50 font-bold text-sm mb-6 backdrop-blur-md">
-              Albuquerque's Trusted Leak Detection Pros
+            <span className="inline-block px-4 py-2 bg-green-700/60 border border-green-400/50 rounded-full text-green-50 font-bold text-sm mb-6 backdrop-blur-md">
+              Missoula's Trusted Garbage Disposal Experts
             </span>
           </div>
 
@@ -58,21 +58,21 @@ const Hero = ({
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-white animate-fade-in-delay-3 drop-shadow-md">
             <div className="flex items-center gap-2">
-              <Shield className="w-5 h-5 text-blue-400" />
+              <Shield className="w-5 h-5 text-green-400" />
               <span className="font-bold">Licensed Plumbers</span>
             </div>
             <div className="flex items-center gap-2">
-              <Droplets className="w-5 h-5 text-blue-400" />
-              <span className="font-bold">Water Experts</span>
+              <Wrench className="w-5 h-5 text-green-400" />
+              <span className="font-bold">Disposal Experts</span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="w-5 h-5 rounded-full bg-blue-600 flex items-center justify-center text-[10px] font-bold text-white">
-                NM
+              <div className="w-5 h-5 rounded-full bg-green-600 flex items-center justify-center text-[10px] font-bold text-white">
+                MT
               </div>
-              <span className="font-bold">Albuquerque Local</span>
+              <span className="font-bold">Missoula Local</span>
             </div>
             <div className="flex items-center gap-2">
-              <AlertTriangle className="w-5 h-5 text-blue-400" />
+              <AlertTriangle className="w-5 h-5 text-green-400" />
               <span className="font-bold">24/7 Emergency</span>
             </div>
           </div>

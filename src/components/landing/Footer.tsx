@@ -6,24 +6,24 @@ const Footer = () => {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "Leak detection Albuquerque NM | Albuquerque Leak Detection Pros",
-    "image": "/leak_detection_hero.jpg",
+    "name": "Garbage disposal repair Missoula MT | Missoula Garbage Disposal Experts",
+    "image": "/garbage_disposal_hero.jpg",
     "telephone": "8777921410",
-    "email": "service@albuquerqueleakdetectionpros.com",
+    "email": "service@missoulagarbagedisposalexperts.com",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Main Street",
-      "addressLocality": "Albuquerque",
-      "addressRegion": "NM",
-      "postalCode": "87101",
+      "addressLocality": "Missoula",
+      "addressRegion": "MT",
+      "postalCode": "59801",
       "addressCountry": "US"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": "35.0844",
-      "longitude": "-106.6504"
+      "latitude": "46.8721",
+      "longitude": "-114.0010"
     },
-    "url": "https://leak-detection-albuquerque-nm.com",
+    "url": "https://garbage-disposal-repair-missoula-mt.com",
     "priceRange": "$$",
     "openingHoursSpecification": [
       {
@@ -36,22 +36,22 @@ const Footer = () => {
     "sameAs": [],
     "areaServed": {
       "@type": "City",
-      "name": "Albuquerque",
+      "name": "Missoula",
       "containedInPlace": {
         "@type": "State",
-        "name": "New Mexico"
+        "name": "Montana"
       }
     },
-    "description": "Professional leak detection and water leak services in Albuquerque, New Mexico. We provide expert leak detection, pipe inspection, and underground leak locating for residential and commercial properties in Bernalillo County.",
+    "description": "Professional garbage disposal repair and installation services in Missoula, Montana. We provide expert garbage disposal repair, replacement, and maintenance for residential and commercial properties in Missoula County.",
     "services": [
-      "Leak detection Albuquerque NM",
-      "Water leak detection Albuquerque",
-      "Underground leak detection Albuquerque",
-      "Slab leak detection Albuquerque",
-      "Pipe inspection services",
-      "Emergency leak response",
-      "Commercial leak detection",
-      "24/7 emergency leak service"
+      "Garbage disposal repair Missoula MT",
+      "Garbage disposal installation Missoula",
+      "Kitchen sink disposal repair Montana",
+      "Garbage disposal replacement Missoula",
+      "Clogged garbage disposal Missoula",
+      "Broken garbage disposal Missoula",
+      "Emergency disposal service",
+      "24/7 emergency disposal repair"
     ]
   };
 
@@ -64,17 +64,17 @@ const Footer = () => {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center">
-                <span className="text-white font-heading font-bold text-lg">ALD</span>
+              <div className="w-10 h-10 rounded-lg bg-green-600 flex items-center justify-center">
+                <span className="text-white font-heading font-bold text-lg">MGD</span>
               </div>
-              <span className="font-heading font-bold text-lg">Albuquerque Leak Detection Pros</span>
+              <span className="font-heading font-bold text-lg">Missoula Garbage Disposal Experts</span>
             </div>
             <p className="text-slate-400 mb-4 text-sm leading-relaxed">
-              Professional leak detection services for Albuquerque and Bernalillo County. We provide expert water leak detection and pipe inspection solutions to protect your property from water damage.
+              Professional garbage disposal services for Missoula and Missoula County. We provide expert garbage disposal repair and installation solutions to keep your kitchen running smoothly.
             </p>
-            <div className="flex items-center gap-2 text-blue-500">
+            <div className="flex items-center gap-2 text-green-500">
               <Shield className="w-4 h-4" />
-              <span className="text-sm font-medium">Licensed NM Plumbers</span>
+              <span className="text-sm font-medium">Licensed MT Plumbers</span>
             </div>
           </div>
 
@@ -82,12 +82,12 @@ const Footer = () => {
           <div>
             <h3 className="font-heading font-bold text-lg mb-4">Our Services</h3>
             <ul className="space-y-2 text-slate-400 text-sm">
-              <li>Water Leak Detection</li>
-              <li>Underground Leak Detection</li>
-              <li>Slab Leak Detection</li>
-              <li>Pipe Inspection Services</li>
-              <li>Emergency Leak Response</li>
-              <li>Commercial Leak Detection</li>
+              <li>Garbage Disposal Repair</li>
+              <li>New Disposal Installation</li>
+              <li>Disposal Replacement</li>
+              <li>Clogged Disposal Service</li>
+              <li>Emergency Disposal Service</li>
+              <li>Commercial Disposal Services</li>
             </ul>
           </div>
 
@@ -100,12 +100,12 @@ const Footer = () => {
                 <a href="tel:8777921410" className="hover:text-white transition-colors">(877) 792-1410</a>
               </li>
               <li className="flex items-center gap-2">
-                <Mail className="w-4 h-4 text-blue-500" />
-                <a href="mailto:service@albuquerqueleakdetectionpros.com" className="hover:text-white transition-colors">service@albuquerqueleakdetectionpros.com</a>
+                <Mail className="w-4 h-4 text-green-500" />
+                <a href="mailto:service@missoulagarbagedisposalexperts.com" className="hover:text-white transition-colors">service@missoulagarbagedisposalexperts.com</a>
               </li>
               <li className="flex items-start gap-2">
-                <MapPin className="w-4 h-4 text-blue-500 mt-0.5" />
-                <span>Albuquerque, New Mexico<br />Bernalillo County</span>
+                <MapPin className="w-4 h-4 text-green-500 mt-0.5" />
+                <span>Missoula, Montana<br />Missoula County</span>
               </li>
               <li className="flex items-center gap-2">
                 <Clock className="w-4 h-4 text-orange-500" />
@@ -118,14 +118,14 @@ const Footer = () => {
           <div>
             <h3 className="font-heading font-bold text-lg mb-4">Service Areas</h3>
             <ul className="space-y-1 text-slate-400 text-sm">
-              <li>Albuquerque, NM</li>
-              <li>Rio Rancho, NM</li>
-              <li>Bernalillo, NM</li>
-              <li>Corrales, NM</li>
-              <li>Los Lunas, NM</li>
-              <li>Bosque Farms, NM</li>
-              <li>Bernalillo County</li>
-              <li>Sandoval County</li>
+              <li>Missoula, MT</li>
+              <li>Hamilton, MT</li>
+              <li>Stevensville, MT</li>
+              <li>Alberton, MT</li>
+              <li>Florence, MT</li>
+              <li>Lolo, MT</li>
+              <li>Missoula County</li>
+              <li>Ravalli County</li>
             </ul>
           </div>
         </div>
@@ -134,26 +134,26 @@ const Footer = () => {
         <div className="border-t border-slate-800 pt-8 mb-8">
           <h3 className="font-heading font-bold text-lg mb-4 text-center">Related Services</h3>
           <div className="flex flex-wrap justify-center gap-4 text-sm">
-            <a href="https://emergencyslableakdetectionnapervill.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-blue-500 hover:bg-slate-800 transition-all duration-300">
-              Emergency Slab Leak <ExternalLink className="w-3 h-3" />
+            <a href="https://freezeproofoutdoorfaucetreplacementoh.netlify.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-green-500 hover:bg-slate-800 transition-all duration-300">
+              Freeze Proof Faucet <ExternalLink className="w-3 h-3" />
             </a>
-            <a href="https://galvanized-pipe-replacement-akron.lovable.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-blue-500 hover:bg-slate-800 transition-all duration-300">
-              Galvanized Pipe Replacement <ExternalLink className="w-3 h-3" />
+            <a href="https://balconydrainleakdetectionservicesau.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-green-500 hover:bg-slate-800 transition-all duration-300">
+              Balcony Drain Leak <ExternalLink className="w-3 h-3" />
             </a>
-            <a href="https://tanklesswaterheaterdescalingbellevu.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-blue-500 hover:bg-slate-800 transition-all duration-300">
-              Tankless Descaling <ExternalLink className="w-3 h-3" />
+            <a href="https://potfillerfaucetinstallationroundroc.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-green-500 hover:bg-slate-800 transition-all duration-300">
+              Pot Filler Faucet <ExternalLink className="w-3 h-3" />
             </a>
-            <a href="https://wellpumpreplacementoverlandparkks.netlify.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-blue-500 hover:bg-slate-800 transition-all duration-300">
-              Well Pump Replacement <ExternalLink className="w-3 h-3" />
+            <a href="https://knobandtubewiringreplacementsavanna.vercel.app/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-white hover:border-green-500 hover:bg-slate-800 transition-all duration-300">
+              Knob and Tube Wiring <ExternalLink className="w-3 h-3" />
             </a>
           </div>
         </div>
 
         {/* Bottom Bar */}
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
-          <p>© {currentYear} Albuquerque Leak Detection Pros. All rights reserved.</p>
+          <p>© {currentYear} Missoula Garbage Disposal Experts. All rights reserved.</p>
           <div className="flex gap-6">
-            <span>Leak detection Albuquerque NM</span>
+            <span>Garbage disposal repair Missoula MT</span>
           </div>
         </div>
       </div>
