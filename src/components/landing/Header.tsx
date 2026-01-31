@@ -13,12 +13,12 @@ const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const services = [
-    { name: "Garbage Disposal Repair", href: "#disposal-info" },
-    { name: "New Disposal Installation", href: "#disposal-info" },
-    { name: "Disposal Replacement", href: "#disposal-info" },
-    { name: "Clogged Disposal Service", href: "#disposal-info" },
-    { name: "Emergency Disposal Service", href: "#disposal-info" },
-    { name: "24/7 Emergency Service", href: "#disposal-info" },
+    { name: "Kitchen Faucet Installation", href: "#faucet-info" },
+    { name: "Bathroom Faucet Installation", href: "#faucet-info" },
+    { name: "Faucet Repair & Replacement", href: "#faucet-info" },
+    { name: "Leaky Faucet Repair", href: "#faucet-info" },
+    { name: "Commercial Faucet Services", href: "#faucet-info" },
+    { name: "Same-Day Installation", href: "#faucet-info" },
   ];
 
   return (
@@ -27,21 +27,21 @@ const Header = () => {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-lg bg-green-600 flex items-center justify-center shadow-md">
-              <span className="text-white font-heading font-bold text-lg">MGD</span>
+            <div className="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center shadow-md">
+              <span className="text-white font-heading font-bold text-lg">SFI</span>
             </div>
             <div>
               <h1 className="font-heading font-bold text-lg text-slate-900 leading-tight">
-                Missoula Garbage Disposal Experts
+                Sioux Falls Faucet Installation Pros
               </h1>
-              <p className="text-xs text-slate-500">Kitchen Disposal Specialists</p>
+              <p className="text-xs text-slate-500">Professional Faucet Specialists</p>
             </div>
           </Link>
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-8">
             <DropdownMenu>
-              <DropdownMenuTrigger className="flex items-center gap-1 text-slate-600 hover:text-green-600 transition-colors font-medium outline-none">
+              <DropdownMenuTrigger className="flex items-center gap-1 text-slate-600 hover:text-blue-600 transition-colors font-medium outline-none">
                 Our Services <ChevronDown className="w-4 h-4" />
               </DropdownMenuTrigger>
               <DropdownMenuContent className="w-64 bg-white">
@@ -55,17 +55,17 @@ const Header = () => {
               </DropdownMenuContent>
             </DropdownMenu>
 
-            <a href="/#about" className="text-slate-600 hover:text-green-600 transition-colors font-medium">
+            <a href="/#about" className="text-slate-600 hover:text-blue-600 transition-colors font-medium">
               Why Us
             </a>
-            <a href="/#contact" className="text-slate-600 hover:text-green-600 transition-colors font-medium">
+            <a href="/#contact" className="text-slate-600 hover:text-blue-600 transition-colors font-medium">
               Contact
             </a>
           </nav>
 
           {/* CTA */}
           <div className="hidden md:flex items-center gap-4">
-            <Button className="bg-green-600 hover:bg-green-700 text-white" size="lg" asChild>
+            <Button className="bg-blue-600 hover:bg-blue-700 text-white" size="lg" asChild>
               <a href="tel:8777921410" className="flex items-center gap-2">
                 <Phone className="w-5 h-5" />
                 (877) 792-1410
@@ -94,7 +94,7 @@ const Header = () => {
                     <a
                       key={service.name}
                       href={service.href}
-                      className="text-slate-600 hover:text-green-600 text-sm"
+                      className="text-slate-600 hover:text-blue-600 text-sm"
                       onClick={() => setMobileMenuOpen(false)}
                     >
                       {service.name}
@@ -102,13 +102,13 @@ const Header = () => {
                   ))}
                 </div>
               </div>
-              <a href="/#about" className="text-slate-600 hover:text-green-600 transition-colors font-medium py-2" onClick={() => setMobileMenuOpen(false)}>
+              <a href="/#about" className="text-slate-600 hover:text-blue-600 transition-colors font-medium py-2" onClick={() => setMobileMenuOpen(false)}>
                 Why Us
               </a>
-              <a href="/#contact" className="text-slate-600 hover:text-green-600 transition-colors font-medium py-2" onClick={() => setMobileMenuOpen(false)}>
+              <a href="/#contact" className="text-slate-600 hover:text-blue-600 transition-colors font-medium py-2" onClick={() => setMobileMenuOpen(false)}>
                 Contact
               </a>
-              <Button className="w-full bg-green-600 hover:bg-green-700 text-white" size="lg" asChild>
+              <Button className="w-full bg-blue-600 hover:bg-blue-700 text-white" size="lg" asChild>
                 <a href="tel:8777921410" className="flex items-center justify-center gap-2">
                   <Phone className="w-5 h-5" />
                   (877) 792-1410
