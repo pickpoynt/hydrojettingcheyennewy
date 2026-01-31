@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Phone, Wrench, Shield, Settings, AlertTriangle } from "lucide-react";
+import { Phone, Wrench, Shield, Settings, AlertTriangle, Droplets } from "lucide-react";
 import React from "react";
 
 interface HeroProps {
@@ -11,12 +11,12 @@ interface HeroProps {
 const Hero = ({
   title = (
     <>
-      Sewer line repair Des Moines IA
-      <span className="block text-orange-400 mt-2">Des Moines Sewer Line Repair Experts: Professional Sewer Solutions.</span>
+      Water softener installation Omaha NE
+      <span className="block text-blue-400 mt-2">Omaha Water Softener Installation Pros: Professional Water Treatment Solutions.</span>
     </>
   ),
-  subtitle = "Professional sewer line repair and replacement services for Des Moines homes and businesses. We provide expert sewer pipe repair, trenchless solutions, and emergency services. Licensed plumbers serving Des Moines metro area.",
-  image = "/sewer_line_repair_hero.jpg"
+  subtitle = "Professional water softener installation and maintenance services for Omaha homes and businesses. We provide expert water softener installation, repair, and maintenance. Licensed plumbers serving Omaha metro area.",
+  image = "/water_softener_installation_hero.jpg"
 }: HeroProps) => {
   return (
     <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
@@ -24,18 +24,18 @@ const Hero = ({
       <div className="absolute inset-0 z-0">
         <img
           src={image}
-          alt="Sewer line repair Des Moines IA"
+          alt="Water softener installation Omaha NE"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-orange-900/70" />
+        <div className="absolute inset-0 bg-gradient-to-br from-blue-900/80 to-blue-700/60" />
       </div>
 
       {/* Simple Content */}
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-3xl">
           <div className="animate-fade-in">
-            <span className="inline-block px-4 py-2 bg-orange-700/60 border border-orange-400/50 rounded-full text-orange-50 font-bold text-sm mb-6 backdrop-blur-md">
-              Des Moines' Trusted Sewer Experts
+            <span className="inline-block px-4 py-2 bg-blue-700/60 border border-blue-400/50 rounded-full text-blue-50 font-bold text-sm mb-6 backdrop-blur-md">
+              Omaha's Trusted Water Experts
             </span>
           </div>
 
@@ -48,7 +48,7 @@ const Hero = ({
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 mb-12 animate-fade-in-delay-2">
-            <Button size="lg" className="bg-orange-600 hover:bg-orange-700 text-white border-none h-14 px-8 text-lg font-bold shadow-xl shadow-orange-900/40" asChild>
+            <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white border-none h-14 px-8 text-lg font-bold shadow-xl shadow-blue-900/40" asChild>
               <a href="tel:8777921410" className="flex items-center gap-2">
                 <Phone className="w-5 h-5" />
                 Call (877) 792-1410
@@ -58,22 +58,22 @@ const Hero = ({
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-white animate-fade-in-delay-3 drop-shadow-md">
             <div className="flex items-center gap-2">
-              <Shield className="w-5 h-5 text-orange-400" />
+              <Shield className="w-5 h-5 text-blue-400" />
               <span className="font-bold">Licensed Plumbers</span>
             </div>
             <div className="flex items-center gap-2">
-              <Wrench className="w-5 h-5 text-orange-400" />
-              <span className="font-bold">Sewer Experts</span>
+              <Wrench className="w-5 h-5 text-blue-400" />
+              <span className="font-bold">Water Experts</span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="w-5 h-5 rounded-full bg-orange-600 flex items-center justify-center text-[10px] font-bold text-white">
-                IA
+              <div className="w-5 h-5 rounded-full bg-blue-600 flex items-center justify-center text-[10px] font-bold text-white">
+                NE
               </div>
-              <span className="font-bold">Des Moines Local</span>
+              <span className="font-bold">Omaha Local</span>
             </div>
             <div className="flex items-center gap-2">
-              <AlertTriangle className="w-5 h-5 text-orange-400" />
-              <span className="font-bold">24/7 Emergency</span>
+              <Droplets className="w-5 h-5 text-blue-400" />
+              <span className="font-bold">Hard Water Solutions</span>
             </div>
           </div>
         </div>

@@ -1,53 +1,53 @@
-import { Wrench, Home, Settings, Shield, AlertTriangle, Clock, DollarSign, RotateCcw } from "lucide-react";
+import { Wrench, Home, Settings, Shield, AlertTriangle, Clock, DollarSign, RotateCcw, Droplets } from "lucide-react";
 
 const services = [
   {
     icon: Wrench,
-    title: "Sewer Pipe Replacement",
-    description: "Complete sewer pipe replacement services using modern materials and techniques. We handle all types of sewer line installations and ensure proper system function in your Des Moines property.",
-    link: "#sewer-info"
+    title: "Salt-Based Water Softener Installation",
+    description: "Traditional ion-exchange systems that effectively remove calcium and magnesium ions from your water supply. Ideal for homes with very hard water in the Omaha area.",
+    link: "#water-softener-info"
   },
   {
     icon: Shield,
-    title: "Trenchless Sewer Repair",
-    description: "Advanced trenchless technology for sewer line repair without extensive excavation. Minimal property disruption while restoring full sewer system functionality for Des Moines homes.",
-    link: "#sewer-info"
+    title: "Salt-Free Water Conditioner Installation",
+    description: "Alternative conditioning systems that don't add sodium to your water. Perfect for health-conscious homeowners who still want hard water treatment benefits.",
+    link: "#water-softener-info"
   },
   {
     icon: Settings,
-    title: "Main Sewer Line Repair",
-    description: "Expert repair services for main sewer lines including root removal, pipe lining, and complete system restoration. Professional solutions for major sewer infrastructure issues.",
-    link: "#sewer-info"
+    title: "Whole House Water Softener Systems",
+    description: "Complete home water softening solutions that treat water at the point of entry. Protect all fixtures and appliances from hard water damage in Omaha homes.",
+    link: "#water-softener-info"
   },
   {
-    icon: AlertTriangle,
-    title: "Emergency Sewer Repair",
-    description: "24/7 emergency sewer repair services for urgent backups, blockages, and system failures. Immediate response to restore your sewer system functionality and prevent property damage.",
-    link: "#sewer-info"
+    icon: Droplets,
+    title: "Water Softener Maintenance",
+    description: "Regular maintenance services to keep your water softener operating at peak efficiency. Extend system life and maintain optimal performance with scheduled care.",
+    link: "#water-softener-info"
   },
   {
     icon: Home,
-    title: "Commercial Sewer Services",
-    description: "Specialized sewer line repair services for Des Moines businesses, restaurants, and commercial facilities. Handle high-volume sewer needs and commercial-grade infrastructure.",
-    link: "#sewer-info"
+    title: "Commercial Water Softening",
+    description: "Specialized water softening systems for Omaha businesses, restaurants, and commercial facilities. Protect equipment and improve efficiency in commercial operations.",
+    link: "#water-softener-info"
   },
   {
     icon: RotateCcw,
-    title: "Sewer System Maintenance",
-    description: "Preventive maintenance services to keep your sewer system functioning optimally. Regular inspections and cleaning to prevent costly emergency repairs in Des Moines properties.",
-    link: "#sewer-info"
+    title: "Water Softener Repair",
+    description: "Expert repair services for all makes and models of water softeners. Troubleshooting and fixing common issues to restore optimal system performance.",
+    link: "#water-softener-info"
   },
   {
     icon: Clock,
-    title: "Same-Day Emergency Service",
-    description: "Reliable same-day emergency sewer repair services for urgent situations. Fast response and professional repair to minimize disruption to your daily routine.",
-    link: "#sewer-info"
+    title: "Same-Day Installation",
+    description: "Reliable same-day water softener installation services for urgent situations. Fast scheduling and professional installation to minimize disruption to your daily routine.",
+    link: "#water-softener-info"
   },
   {
     icon: DollarSign,
     title: "Free Cost Estimates",
-    description: "Detailed written estimates for all sewer line repair projects. Transparent pricing with no hidden fees. Competitive rates for Des Moines homeowners and businesses.",
-    link: "#sewer-info"
+    description: "Detailed written estimates for all water softener installation projects. Transparent pricing with no hidden fees. Competitive rates for Omaha homeowners and businesses.",
+    link: "#water-softener-info"
   },
 ];
 
@@ -57,10 +57,10 @@ const Services = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-            Sewer Line Repair Services
+            Water Softener Installation Services
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Professional sewer line repair and replacement services for Des Moines homes and businesses. Expert sewer solutions for reliable waste management.
+            Professional water softener installation and maintenance services for Omaha homes and businesses. Expert water treatment solutions for hard water problems.
           </p>
         </div>
 
@@ -73,10 +73,10 @@ const Services = () => {
                 className="group bg-slate-50 border border-slate-100 rounded-xl p-6 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer"
               >
                 <a href={service.link}>
-                  <div className="w-12 h-12 rounded-lg bg-orange-100 flex items-center justify-center mb-4 group-hover:bg-orange-600 transition-colors">
-                    <Icon className="w-6 h-6 text-orange-600 group-hover:text-white transition-colors" />
+                  <div className="w-12 h-12 rounded-lg bg-blue-100 flex items-center justify-center mb-4 group-hover:bg-blue-600 transition-colors">
+                    <Icon className="w-6 h-6 text-blue-600 group-hover:text-white transition-colors" />
                   </div>
-                  <h3 className="text-lg font-heading font-bold text-slate-900 mb-2 group-hover:text-orange-600 transition-colors">
+                  <h3 className="text-lg font-heading font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">
                     {service.title}
                   </h3>
                   <p className="text-slate-600 text-sm leading-relaxed">

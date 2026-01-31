@@ -4,20 +4,20 @@ const RandomLinks = () => {
   // Randomly selected 4 links from the provided list
   const links = [
     {
-      name: "Emergency Slab Leak Detection Naperville",
-      url: "https://emergencyslableakdetectionnapervill.vercel.app/"
+      name: "Freeze Proof Outdoor Faucet Replacement OH",
+      url: "https://freezeproofoutdoorfaucetreplacementoh.netlify.app/"
     },
     {
-      name: "Galvanized Pipe Replacement Akron",
-      url: "https://galvanized-pipe-replacement-akron.lovable.app/"
+      name: "Baseboard Heater Installation Seattle WA",
+      url: "https://baseboardheaterinstallationseattlew.vercel.app/"
     },
     {
-      name: "Toilet Flange Repair Tallahassee",
-      url: "https://toiletflangerepairtallahassee.netlify.app/"
+      name: "Greywater System Installation Tempe",
+      url: "https://greywatersysteminstallationtempe.vercel.app/"
     },
     {
-      name: "Trenchless Pipe Relining Huntsville",
-      url: "https://trenchlesspiperelininghuntsville.netlify.app/"
+      name: "Black Mold Removal Skykomish WA",
+      url: "https://blackmoldremovalskykomishwa.vercel.app/"
     }
   ];
 
@@ -29,7 +29,7 @@ const RandomLinks = () => {
             Related Services
           </h3>
           <p className="text-slate-600">
-            Explore our network of specialized plumbing services across the United States
+            Explore our network of specialized home service providers across the United States
           </p>
         </div>
 
@@ -40,7 +40,7 @@ const RandomLinks = () => {
               href={link.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-white border border-slate-200 rounded-lg hover:shadow-md hover:border-orange-300 transition-all duration-200 text-slate-700 hover:text-orange-600 font-medium"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-white border border-slate-200 rounded-lg hover:shadow-md hover:border-blue-300 transition-all duration-200 text-slate-700 hover:text-blue-600 font-medium"
             >
               <Link className="w-4 h-4" />
               {link.name}
