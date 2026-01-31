@@ -11,12 +11,12 @@ interface HeroProps {
 const Hero = ({
   title = (
     <>
-      Faucet installation Sioux Falls SD
-      <span className="block text-blue-400 mt-2">Sioux Falls Faucet Installation Pros: Professional Faucet Solutions.</span>
+      Sewer line repair Des Moines IA
+      <span className="block text-orange-400 mt-2">Des Moines Sewer Line Repair Experts: Professional Sewer Solutions.</span>
     </>
   ),
-  subtitle = "Professional faucet installation and replacement services for Sioux Falls homes and businesses. We provide expert faucet installation, repair, and maintenance. Licensed plumbers serving Sioux Falls with reliable service.",
-  image = "/faucet_installation_hero.jpg"
+  subtitle = "Professional sewer line repair and replacement services for Des Moines homes and businesses. We provide expert sewer pipe repair, trenchless solutions, and emergency services. Licensed plumbers serving Des Moines metro area.",
+  image = "/sewer_line_repair_hero.jpg"
 }: HeroProps) => {
   return (
     <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
@@ -24,18 +24,18 @@ const Hero = ({
       <div className="absolute inset-0 z-0">
         <img
           src={image}
-          alt="Faucet installation Sioux Falls SD"
+          alt="Sewer line repair Des Moines IA"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-blue-900/70" />
+        <div className="absolute inset-0 bg-orange-900/70" />
       </div>
 
       {/* Simple Content */}
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-3xl">
           <div className="animate-fade-in">
-            <span className="inline-block px-4 py-2 bg-blue-700/60 border border-blue-400/50 rounded-full text-blue-50 font-bold text-sm mb-6 backdrop-blur-md">
-              Sioux Falls' Trusted Faucet Experts
+            <span className="inline-block px-4 py-2 bg-orange-700/60 border border-orange-400/50 rounded-full text-orange-50 font-bold text-sm mb-6 backdrop-blur-md">
+              Des Moines' Trusted Sewer Experts
             </span>
           </div>
 
@@ -58,22 +58,22 @@ const Hero = ({
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-white animate-fade-in-delay-3 drop-shadow-md">
             <div className="flex items-center gap-2">
-              <Shield className="w-5 h-5 text-blue-400" />
+              <Shield className="w-5 h-5 text-orange-400" />
               <span className="font-bold">Licensed Plumbers</span>
             </div>
             <div className="flex items-center gap-2">
-              <Wrench className="w-5 h-5 text-blue-400" />
-              <span className="font-bold">Faucet Experts</span>
+              <Wrench className="w-5 h-5 text-orange-400" />
+              <span className="font-bold">Sewer Experts</span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="w-5 h-5 rounded-full bg-blue-600 flex items-center justify-center text-[10px] font-bold text-white">
-                SD
+              <div className="w-5 h-5 rounded-full bg-orange-600 flex items-center justify-center text-[10px] font-bold text-white">
+                IA
               </div>
-              <span className="font-bold">Sioux Falls Local</span>
+              <span className="font-bold">Des Moines Local</span>
             </div>
             <div className="flex items-center gap-2">
-              <Settings className="w-5 h-5 text-blue-400" />
-              <span className="font-bold">Professional Service</span>
+              <AlertTriangle className="w-5 h-5 text-orange-400" />
+              <span className="font-bold">24/7 Emergency</span>
             </div>
           </div>
         </div>

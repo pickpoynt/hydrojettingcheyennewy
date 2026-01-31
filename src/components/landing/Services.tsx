@@ -3,51 +3,51 @@ import { Wrench, Home, Settings, Shield, AlertTriangle, Clock, DollarSign, Rotat
 const services = [
   {
     icon: Wrench,
-    title: "Kitchen Faucet Installation",
-    description: "Professional kitchen faucet installation with proper plumbing connections. We handle all types of kitchen faucets and ensure leak-free performance in your Sioux Falls home.",
-    link: "#faucet-info"
+    title: "Sewer Pipe Replacement",
+    description: "Complete sewer pipe replacement services using modern materials and techniques. We handle all types of sewer line installations and ensure proper system function in your Des Moines property.",
+    link: "#sewer-info"
   },
   {
     icon: Shield,
-    title: "Bathroom Faucet Installation",
-    description: "Expert bathroom faucet installation for sinks, showers, and bathtubs. Professional installation with proper sealing and water pressure optimization for Sioux Falls homes.",
-    link: "#faucet-info"
+    title: "Trenchless Sewer Repair",
+    description: "Advanced trenchless technology for sewer line repair without extensive excavation. Minimal property disruption while restoring full sewer system functionality for Des Moines homes.",
+    link: "#sewer-info"
   },
   {
     icon: Settings,
-    title: "Faucet Repair & Replacement",
-    description: "Complete faucet repair and replacement services including removal of old fixtures and installation of new, modern models. Upgrade to water-efficient faucet systems.",
-    link: "#faucet-info"
+    title: "Main Sewer Line Repair",
+    description: "Expert repair services for main sewer lines including root removal, pipe lining, and complete system restoration. Professional solutions for major sewer infrastructure issues.",
+    link: "#sewer-info"
   },
   {
     icon: AlertTriangle,
-    title: "Leaky Faucet Repair",
-    description: "Fast repair services for dripping, leaking, or malfunctioning faucets. Quick diagnosis and reliable fixes to stop water waste and prevent damage in Sioux Falls homes.",
-    link: "#faucet-info"
+    title: "Emergency Sewer Repair",
+    description: "24/7 emergency sewer repair services for urgent backups, blockages, and system failures. Immediate response to restore your sewer system functionality and prevent property damage.",
+    link: "#sewer-info"
   },
   {
     icon: Home,
-    title: "Commercial Faucet Services",
-    description: "Specialized faucet installation services for Sioux Falls businesses, restaurants, and commercial facilities. Handle high-traffic faucet needs and commercial-grade fixtures.",
-    link: "#faucet-info"
+    title: "Commercial Sewer Services",
+    description: "Specialized sewer line repair services for Des Moines businesses, restaurants, and commercial facilities. Handle high-volume sewer needs and commercial-grade infrastructure.",
+    link: "#sewer-info"
   },
   {
     icon: RotateCcw,
-    title: "Faucet Maintenance",
-    description: "Regular maintenance services to keep your faucets functioning optimally. Preventive care extends fixture life and prevents costly emergency repairs in Sioux Falls properties.",
-    link: "#faucet-info"
+    title: "Sewer System Maintenance",
+    description: "Preventive maintenance services to keep your sewer system functioning optimally. Regular inspections and cleaning to prevent costly emergency repairs in Des Moines properties.",
+    link: "#sewer-info"
   },
   {
     icon: Clock,
-    title: "Same-Day Installation",
-    description: "Reliable same-day faucet installation services for urgent situations. Fast scheduling and professional installation to minimize disruption to your daily routine.",
-    link: "#faucet-info"
+    title: "Same-Day Emergency Service",
+    description: "Reliable same-day emergency sewer repair services for urgent situations. Fast response and professional repair to minimize disruption to your daily routine.",
+    link: "#sewer-info"
   },
   {
     icon: DollarSign,
     title: "Free Cost Estimates",
-    description: "Detailed written estimates for all faucet installation projects. Transparent pricing with no hidden fees. Competitive rates for Sioux Falls homeowners and businesses.",
-    link: "#faucet-info"
+    description: "Detailed written estimates for all sewer line repair projects. Transparent pricing with no hidden fees. Competitive rates for Des Moines homeowners and businesses.",
+    link: "#sewer-info"
   },
 ];
 
@@ -57,10 +57,10 @@ const Services = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-            Faucet Installation Services
+            Sewer Line Repair Services
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Professional faucet installation and repair services for Sioux Falls homes and businesses. Expert faucet solutions for reliable water delivery.
+            Professional sewer line repair and replacement services for Des Moines homes and businesses. Expert sewer solutions for reliable waste management.
           </p>
         </div>
 
@@ -73,10 +73,10 @@ const Services = () => {
                 className="group bg-slate-50 border border-slate-100 rounded-xl p-6 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer"
               >
                 <a href={service.link}>
-                  <div className="w-12 h-12 rounded-lg bg-blue-100 flex items-center justify-center mb-4 group-hover:bg-blue-600 transition-colors">
-                    <Icon className="w-6 h-6 text-blue-600 group-hover:text-white transition-colors" />
+                  <div className="w-12 h-12 rounded-lg bg-orange-100 flex items-center justify-center mb-4 group-hover:bg-orange-600 transition-colors">
+                    <Icon className="w-6 h-6 text-orange-600 group-hover:text-white transition-colors" />
                   </div>
-                  <h3 className="text-lg font-heading font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">
+                  <h3 className="text-lg font-heading font-bold text-slate-900 mb-2 group-hover:text-orange-600 transition-colors">
                     {service.title}
                   </h3>
                   <p className="text-slate-600 text-sm leading-relaxed">

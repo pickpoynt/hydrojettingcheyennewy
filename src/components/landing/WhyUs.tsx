@@ -4,40 +4,40 @@ const reasons = [
   {
     icon: Shield,
     title: "Licensed Plumbers",
-    description: "Our faucet installation technicians are licensed South Dakota plumbers with specialized training in faucet installation and repair. We follow strict safety protocols and local building codes for proper installation."
+    description: "Our sewer line repair technicians are licensed Iowa plumbers with specialized training in sewer system repair and replacement. We follow strict safety protocols and local building codes for proper installation."
   },
   {
     icon: Wrench,
-    title: "Faucet System Experts",
-    description: "We specialize in all types of faucets including kitchen, bathroom, and commercial fixtures. Our team understands the critical importance of proper faucet function for water efficiency and convenience."
+    title: "Sewer System Experts",
+    description: "We specialize in all types of sewer line repairs including residential, commercial, and municipal systems. Our team understands the critical importance of proper sewer function for health and property protection."
   },
   {
     icon: Home,
-    title: "Sioux Falls Community Focused",
-    description: "We understand Sioux Falls' unique plumbing challenges, from seasonal temperature fluctuations to local permitting requirements. Our local expertise ensures solutions tailored to Sioux Falls properties."
+    title: "Des Moines Community Focused",
+    description: "We understand Des Moines' unique sewer challenges, from aging infrastructure to soil conditions. Our local expertise ensures solutions tailored to Des Moines metro properties."
   },
   {
     icon: HardHat,
-    title: "Professional Installation",
-    description: "We provide reliable faucet installation services with emphasis on quality craftsmanship. Fast scheduling and professional installation to minimize disruption to your daily routine."
+    title: "Emergency Response",
+    description: "We provide 24/7 emergency sewer repair services because sewer backups can't wait. Fast response times to restore your sewer function and prevent property damage and health hazards."
   },
   {
     icon: DollarSign,
     title: "Transparent Pricing",
-    description: "We provide detailed written estimates before work begins with no hidden fees. Our competitive pricing includes all materials, labor, and permits for complete faucet installation services."
+    description: "We provide detailed written estimates before work begins with no hidden fees. Our competitive pricing includes all materials, labor, and permits for complete sewer line repair services."
   },
   {
     icon: Clock,
     title: "Reliable Service",
-    description: "We respect your time with punctual appointments and efficient faucet installation services. Most installations can be completed in one visit, with immediate testing to ensure proper operation."
+    description: "We respect your time with punctual appointments and efficient sewer repair services. Most repairs can be completed in one visit, with immediate testing to ensure proper operation."
   }
 ];
 
 const stats = [
-  { number: "500+", label: "Faucets Installed" },
+  { number: "300+", label: "Sewer Lines Repaired" },
   { number: "100%", label: "Licensed Plumbers" },
-  { number: "Same-Day", label: "Service Available" },
-  { number: "Local", label: "Sioux Falls" }
+  { number: "24/7", label: "Emergency Service" },
+  { number: "Local", label: "Des Moines" }
 ];
 
 const WhyUs = () => {
@@ -46,10 +46,10 @@ const WhyUs = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-            Why Sioux Falls Chooses Our Faucet Installation Services
+            Why Des Moines Chooses Our Sewer Line Repair Services
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Combining faucet expertise with local knowledge to deliver reliable faucet installation services that keep Sioux Falls families and businesses water systems running smoothly.
+            Combining sewer expertise with local knowledge to deliver reliable sewer line repair services that keep Des Moines families and businesses waste systems running smoothly.
           </p>
         </div>
 
@@ -61,8 +61,8 @@ const WhyUs = () => {
                 key={index}
                 className="bg-white border border-slate-100 rounded-xl p-6 hover:shadow-lg transition-shadow"
               >
-                <div className="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center mb-4">
-                  <Icon className="w-6 h-6 text-blue-600" />
+                <div className="w-12 h-12 rounded-lg bg-orange-50 flex items-center justify-center mb-4">
+                  <Icon className="w-6 h-6 text-orange-600" />
                 </div>
                 <h3 className="text-xl font-heading font-bold text-slate-900 mb-3">
                   {reason.title}
@@ -79,7 +79,7 @@ const WhyUs = () => {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 bg-white border border-slate-100 rounded-xl p-8 shadow-sm">
           {stats.map((stat, index) => (
             <div key={index} className="text-center">
-              <div className="text-3xl md:text-4xl font-heading font-bold text-blue-600 mb-2">
+              <div className="text-3xl md:text-4xl font-heading font-bold text-orange-600 mb-2">
                 {stat.number}
               </div>
               <div className="text-sm text-slate-500 font-medium uppercase tracking-wide">

@@ -2,93 +2,93 @@ import Header from "@/components/landing/Header";
 import Hero from "@/components/landing/Hero";
 import Services from "@/components/landing/Services";
 import WhyUs from "@/components/landing/WhyUs";
-import FaucetInstallationInfo from "@/components/landing/FaucetInstallationInfo";
+import SewerLineRepairInfo from "@/components/landing/SewerLineRepairInfo";
 import FAQ from "@/components/landing/FAQ";
 import Contact from "@/components/landing/Contact";
 import Footer from "@/components/landing/Footer";
-import RandomLinks from "@/components/landing/RandomLinks";
+
 import { Helmet } from "react-helmet-async";
 
 const Index = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Faucet installation Sioux Falls SD | Sioux Falls Faucet Installation Pros</title>
-        <meta name="description" content="Professional faucet installation services in Sioux Falls, South Dakota. Expert faucet replacement, repair, and installation for kitchens and bathrooms. Licensed plumbers serving Sioux Falls and surrounding areas. Call (877) 792-1410." />
-        <meta name="keywords" content="faucet installation Sioux Falls SD, faucet replacement Sioux Falls, kitchen faucet installation South Dakota, bathroom faucet repair Sioux Falls, sink faucet installation Sioux Falls, professional faucet installer Sioux Falls" />
-        <link rel="canonical" href="https://faucet-installation-sioux-falls-sd.com/" />
+        <title>Sewer line repair Des Moines IA | Des Moines Sewer Line Repair Experts</title>
+        <meta name="description" content="Professional sewer line repair services in Des Moines, Iowa. Expert sewer pipe repair, replacement, and trenchless solutions for residential and commercial properties. Licensed plumbers serving Des Moines metro area. Call (877) 792-1410." />
+        <meta name="keywords" content="sewer line repair Des Moines IA, sewer pipe replacement Des Moines, trenchless sewer repair Iowa, underground sewer line repair Des Moines, main sewer line repair Iowa, emergency sewer repair Des Moines" />
+        <link rel="canonical" href="https://sewer-line-repair-des-moines-ia.com/" />
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
-            "name": "Sioux Falls Faucet Installation Pros",
-            "image": "/faucet_installation_hero.jpg",
+            "name": "Des Moines Sewer Line Repair Experts",
+            "image": "/sewer_line_repair_hero.jpg",
             "telephone": "+1-877-792-1410",
             "address": {
               "@type": "PostalAddress",
-              "addressLocality": "Sioux Falls",
-              "addressRegion": "SD",
-              "postalCode": "57101",
+              "addressLocality": "Des Moines",
+              "addressRegion": "IA",
+              "postalCode": "50301",
               "addressCountry": "US"
             },
             "geo": {
               "@type": "GeoCoordinates",
-              "latitude": "43.5460",
-              "longitude": "-96.7313"
+              "latitude": "41.6005",
+              "longitude": "-93.6091"
             },
             "openingHours": "Mo-Su 00:00-23:59",
             "serviceArea": {
               "@type": "Place",
-              "name": "Sioux Falls, South Dakota"
+              "name": "Des Moines, Iowa"
             },
             "priceRange": "$$",
-            "description": "Professional faucet installation and replacement services in Sioux Falls, South Dakota. We provide expert faucet installation, repair, and maintenance for residential and commercial properties throughout Sioux Falls and surrounding areas."
+            "description": "Professional sewer line repair and replacement services in Des Moines, Iowa. We provide expert sewer pipe repair, trenchless solutions, and emergency sewer services for residential and commercial properties throughout the Des Moines metro area."
           })}
         </script>
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Service",
-            "serviceType": "Faucet Installation",
+            "serviceType": "Sewer Line Repair",
             "provider": {
               "@type": "LocalBusiness",
-              "name": "Sioux Falls Faucet Installation Pros",
+              "name": "Des Moines Sewer Line Repair Experts",
               "telephone": "+1-877-792-1410"
             },
             "areaServed": {
               "@type": "Place",
-              "name": "Sioux Falls, South Dakota"
+              "name": "Des Moines, Iowa"
             },
             "hasOfferCatalog": {
               "@type": "OfferCatalog",
-              "name": "Faucet Installation Services",
+              "name": "Sewer Line Repair Services",
               "itemListElement": [
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Kitchen Faucet Installation"
+                    "name": "Sewer Pipe Replacement"
                   }
                 },
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Bathroom Faucet Installation"
+                    "name": "Trenchless Sewer Repair"
                   }
                 },
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Faucet Repair and Replacement"
+                    "name": "Main Sewer Line Repair"
                   }
                 },
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Leaky Faucet Repair"
+                    "name": "Emergency Sewer Repair"
                   }
                 }
               ]
@@ -97,25 +97,24 @@ const Index = () => {
         </script>
 
         {/* Open Graph Tags */}
-        <meta property="og:title" content="Faucet installation Sioux Falls SD | Sioux Falls Faucet Installation Pros" />
-        <meta property="og:description" content="Professional faucet installation services in Sioux Falls, South Dakota. Expert faucet replacement and repair for kitchens and bathrooms." />
+        <meta property="og:title" content="Sewer line repair Des Moines IA | Des Moines Sewer Line Repair Experts" />
+        <meta property="og:description" content="Professional sewer line repair services in Des Moines, Iowa. Expert sewer pipe replacement and trenchless repair solutions." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://faucet-installation-sioux-falls-sd.com/" />
-        <meta property="og:image" content="/faucet_installation_hero.jpg" />
+        <meta property="og:url" content="https://sewer-line-repair-des-moines-ia.com/" />
+        <meta property="og:image" content="/sewer_line_repair_hero.jpg" />
 
         {/* Twitter Tags */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Faucet installation Sioux Falls SD | Sioux Falls Faucet Installation Pros" />
-        <meta name="twitter:description" content="Professional faucet installation services in Sioux Falls SD. Expert faucet replacement and repair for kitchens and bathrooms. Call (877) 792-1410." />
-        <meta name="twitter:image" content="/faucet_installation_hero.jpg" />
+        <meta name="twitter:title" content="Sewer line repair Des Moines IA | Des Moines Sewer Line Repair Experts" />
+        <meta name="twitter:description" content="Professional sewer line repair services in Des Moines IA. Expert sewer pipe replacement and trenchless repair solutions. Call (877) 792-1410." />
+        <meta name="twitter:image" content="/sewer_line_repair_hero.jpg" />
       </Helmet>
       <Header />
       <Hero />
       <Services />
       <WhyUs />
-      <FaucetInstallationInfo />
+      <SewerLineRepairInfo />
       <FAQ />
-      <RandomLinks />
       <Contact />
       <Footer />
     </div>
